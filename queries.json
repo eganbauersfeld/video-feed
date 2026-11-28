@@ -10,7 +10,10 @@
       "making handmade leather shoes|viewCount": "2026-11-26",
       "woodworking build beautiful table|relevance": "2026-11-27",
       "small apartment design tour architect|relevance": "2026-11-27",
-      "making a chair start to finish|relevance": "2026-11-27"
+      "making a chair start to finish|relevance": "2026-11-27",
+      "woodworking build beautiful table|viewCount": "2026-11-28",
+      "small apartment design tour architect|viewCount": "2026-11-28",
+      "making a chair start to finish|viewCount": "2026-11-28"
     }
   },
   "design-ideas": {
@@ -24,7 +27,10 @@
       "the design of everyday things explained|viewCount": "2026-11-26",
       "architect explains why this building works|relevance": "2026-11-27",
       "history of a typeface|relevance": "2026-11-27",
-      "why good design is invisible|relevance": "2026-11-27"
+      "why good design is invisible|relevance": "2026-11-27",
+      "architect explains why this building works|viewCount": "2026-11-28",
+      "history of a typeface|viewCount": "2026-11-28",
+      "why good design is invisible|viewCount": "2026-11-28"
     }
   },
   "business-strategy": {
@@ -38,7 +44,10 @@
       "how this company actually makes money|viewCount": "2026-11-26",
       "the strategy behind|relevance": "2026-11-27",
       "how this company dominates its market|relevance": "2026-11-27",
-      "the economics of|relevance": "2026-11-27"
+      "the economics of|relevance": "2026-11-27",
+      "the strategy behind|viewCount": "2026-11-28",
+      "how this company dominates its market|viewCount": "2026-11-28",
+      "the economics of|viewCount": "2026-11-28"
     }
   },
   "claude-building": {
@@ -52,7 +61,10 @@
       "claude code tips from real projects|viewCount": "2026-11-26",
       "anthropic claude tutorial|relevance": "2026-11-27",
       "claude code agents workflow|relevance": "2026-11-27",
-      "building a full app with claude|relevance": "2026-11-27"
+      "building a full app with claude|relevance": "2026-11-27",
+      "anthropic claude tutorial|viewCount": "2026-11-28",
+      "claude code agents workflow|viewCount": "2026-11-28",
+      "building a full app with claude|viewCount": "2026-11-28"
     }
   },
   "clever-builds": {
@@ -66,7 +78,10 @@
       "3d printed engine build|viewCount": "2026-11-26",
       "homemade robot build test|relevance": "2026-11-27",
       "I engineered a|relevance": "2026-11-27",
-      "I made a machine that|relevance": "2026-11-27"
+      "I made a machine that|relevance": "2026-11-27",
+      "homemade robot build test|viewCount": "2026-11-28",
+      "I engineered a|viewCount": "2026-11-28",
+      "I made a machine that|viewCount": "2026-11-28"
     }
   },
   "science-aha": {
@@ -80,7 +95,10 @@
       "math puzzle with surprising answer|viewCount": "2026-11-26",
       "slow motion science explained|relevance": "2026-11-27",
       "the paradox that confused mathematicians|relevance": "2026-11-27",
-      "physics demo that looks impossible|relevance": "2026-11-27"
+      "physics demo that looks impossible|relevance": "2026-11-27",
+      "slow motion science explained|viewCount": "2026-11-28",
+      "the paradox that confused mathematicians|viewCount": "2026-11-28",
+      "physics demo that looks impossible|viewCount": "2026-11-28"
     }
   },
   "wild-projects": {
@@ -94,7 +112,10 @@
       "camping in a strange place|viewCount": "2026-11-26",
       "off grid project vlog|relevance": "2026-11-27",
       "building an off grid cabin alone|relevance": "2026-11-27",
-      "restoring an abandoned truck in the woods|relevance": "2026-11-27"
+      "restoring an abandoned truck in the woods|relevance": "2026-11-27",
+      "off grid project vlog|viewCount": "2026-11-28",
+      "building an off grid cabin alone|viewCount": "2026-11-28",
+      "restoring an abandoned truck in the woods|viewCount": "2026-11-28"
     }
   },
   "story-and-craft-of-film": {
@@ -108,7 +129,10 @@
       "making of a short film|viewCount": "2026-11-26",
       "filmmaker vlog story|relevance": "2026-11-27",
       "how this one take shot was filmed|relevance": "2026-11-27",
-      "editing breakdown of a short film|relevance": "2026-11-27"
+      "editing breakdown of a short film|relevance": "2026-11-27",
+      "filmmaker vlog story|viewCount": "2026-11-28",
+      "how this one take shot was filmed|viewCount": "2026-11-28",
+      "editing breakdown of a short film|viewCount": "2026-11-28"
     }
   },
   "small-business": {
@@ -122,7 +146,10 @@
       "I tried to save a failing business|viewCount": "2026-11-26",
       "trades business profit margins|relevance": "2026-11-27",
       "how much money does a coffee shop make|relevance": "2026-11-27",
-      "running a small bakery real numbers|relevance": "2026-11-27"
+      "running a small bakery real numbers|relevance": "2026-11-27",
+      "trades business profit margins|viewCount": "2026-11-28",
+      "how much money does a coffee shop make|viewCount": "2026-11-28",
+      "running a small bakery real numbers|viewCount": "2026-11-28"
     }
   },
   "sports-stories": {
@@ -136,7 +163,10 @@
       "table tennis pro story|viewCount": "2026-11-26",
       "how this team built a dynasty|relevance": "2026-11-27",
       "the story behind F1's greatest rivalry|relevance": "2026-11-27",
-      "untold story of an NBA legend|relevance": "2026-11-27"
+      "untold story of an NBA legend|relevance": "2026-11-27",
+      "how this team built a dynasty|viewCount": "2026-11-28",
+      "the story behind F1's greatest rivalry|viewCount": "2026-11-28",
+      "untold story of an NBA legend|viewCount": "2026-11-28"
     }
   },
   "watch-dealing": {
@@ -150,7 +180,10 @@
       "is this watch fake dealer|viewCount": "2026-11-26",
       "history of watch brand|relevance": "2026-11-27",
       "watch dealer buying a rolex|relevance": "2026-11-27",
-      "is this rolex real or fake|relevance": "2026-11-27"
+      "is this rolex real or fake|relevance": "2026-11-27",
+      "history of watch brand|viewCount": "2026-11-28",
+      "watch dealer buying a rolex|viewCount": "2026-11-28",
+      "is this rolex real or fake|viewCount": "2026-11-28"
     }
   },
   "tech-reviews": {
@@ -164,7 +197,10 @@
       "why this product failed|viewCount": "2026-11-26",
       "laptop review design|relevance": "2026-11-27",
       "how this company changed tech|relevance": "2026-11-27",
-      "long term review this year|relevance": "2026-11-27"
+      "long term review this year|relevance": "2026-11-27",
+      "laptop review design|viewCount": "2026-11-28",
+      "how this company changed tech|viewCount": "2026-11-28",
+      "long term review this year|viewCount": "2026-11-28"
     }
   },
   "big-creators-standouts": {
@@ -173,9 +209,9 @@
       "MrBeast new video|relevance": "2026-11-27",
       "Jesse James West|relevance": "2026-11-27",
       "Magnus Midtbø|relevance": "2026-11-27",
-      "MrBeast new video|viewCount": "2026-11-26",
-      "Jesse James West|viewCount": "2026-11-26",
-      "Magnus Midtbø|viewCount": "2026-11-26"
+      "MrBeast new video|viewCount": "2026-11-28",
+      "Jesse James West|viewCount": "2026-11-28",
+      "Magnus Midtbø|viewCount": "2026-11-28"
     }
   }
 }

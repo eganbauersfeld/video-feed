@@ -11,11 +11,16 @@
     {
       "id": "sketch-product",
       "date": "2026-11-27"
+    },
+    {
+      "id": "build-video-feed",
+      "date": "2026-11-28"
     }
   ],
   "cycle": [
     "sunset",
     "new-restaurant",
-    "sketch-product"
+    "sketch-product",
+    "build-video-feed"
   ]
 }
