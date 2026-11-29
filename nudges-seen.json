@@ -15,12 +15,17 @@
     {
       "id": "build-video-feed",
       "date": "2026-11-28"
+    },
+    {
+      "id": "build-family-tree",
+      "date": "2026-11-29"
     }
   ],
   "cycle": [
     "sunset",
     "new-restaurant",
     "sketch-product",
-    "build-video-feed"
+    "build-video-feed",
+    "build-family-tree"
   ]
 }

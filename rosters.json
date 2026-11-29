@@ -2,7 +2,7 @@
   "design-craft": {
     "UC_zQ777U6YTyatP3P1wi3xw": {
       "name": "NEVER TOO SMALL",
-      "accepted": 4,
+      "accepted": 5,
       "rostered": false
     },
     "UCc6L2C09Gs6euMoUyqiz02Q": {
@@ -12,7 +12,7 @@
     },
     "UCAbAsEZ-0LccTNbl8r-3EaQ": {
       "name": "Scott Yu-Jan",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     },
     "UCkFuTMFrIc-7gG8K69MsuFA": {
@@ -24,7 +24,7 @@
   "design-ideas": {
     "UCFzr6ae9Uv-a_tCmHmkw49g": {
       "name": "Eric Strebel",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     },
     "UC6n8I1UDTKP1IWjQMg6_TwA": {
@@ -43,12 +43,17 @@
       "name": "Sharbel A.",
       "accepted": 1,
       "rostered": false
+    },
+    "UCrJrY9gMcbRL2APnFCXiuBQ": {
+      "name": "Christian Peverelli",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
     "UCgNg3vwj3xt7QOrcIDaHdFg": {
       "name": "PolyMatter",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     },
     "UC-shwXXsAMe80fmxQ2NF8xg": {
@@ -67,6 +72,11 @@
       "name": "Wranglerstar",
       "accepted": 2,
       "rostered": false
+    },
+    "UCuFptQhYGG584OSbY1-gIyQ": {
+      "name": "Beyond Survival",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "sports-stories": {
@@ -79,12 +89,17 @@
       "name": "More Than Athletes",
       "accepted": 1,
       "rostered": false
+    },
+    "UC0_J0Z6TpyB8KNYLZrlxECA": {
+      "name": "Raftar Sports",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "watch-dealing": {
     "UCv2sL-VAAMN8piWatCR_SdA": {
       "name": "Mr. Watchman",
-      "accepted": 4,
+      "accepted": 5,
       "rostered": false
     }
   },
@@ -108,6 +123,11 @@
       "name": "Stuff Made Here",
       "accepted": 1,
       "rostered": false
+    },
+    "UC72YiYkvqzR1wqClJKtISnQ": {
+      "name": "Dorian Todd",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "science-aha": {
@@ -118,7 +138,7 @@
     },
     "UCoxcjq-8xIDTYp3uz647V5A": {
       "name": "Numberphile",
-      "accepted": 2,
+      "accepted": 3,
       "rostered": false
     }
   },
@@ -149,6 +169,11 @@
       "name": "AI WORLDWIDE",
       "accepted": 1,
       "rostered": false
+    },
+    "UCFmdAT3ke2B_-KxMpDHjJAg": {
+      "name": "Judy Norton",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "tech-reviews": {
@@ -164,6 +189,11 @@
     },
     "UCBJycsmduvYEL83R_U4JriQ": {
       "name": "Marques Brownlee",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCAuaBtR8Qr-FRomAAhaD22w": {
+      "name": "TotallydubbedHD",
       "accepted": 1,
       "rostered": false
     }
