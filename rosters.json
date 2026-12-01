@@ -2,7 +2,7 @@
   "design-craft": {
     "UC_zQ777U6YTyatP3P1wi3xw": {
       "name": "NEVER TOO SMALL",
-      "accepted": 5,
+      "accepted": 6,
       "rostered": false
     },
     "UCc6L2C09Gs6euMoUyqiz02Q": {
@@ -12,7 +12,7 @@
     },
     "UCAbAsEZ-0LccTNbl8r-3EaQ": {
       "name": "Scott Yu-Jan",
-      "accepted": 2,
+      "accepted": 3,
       "rostered": false
     },
     "UCkFuTMFrIc-7gG8K69MsuFA": {
@@ -29,6 +29,11 @@
     },
     "UC6n8I1UDTKP1IWjQMg6_TwA": {
       "name": "The B1M",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCQdI1zYa-0MvrGpCPNYj2CA": {
+      "name": "Urban Planner Explained",
       "accepted": 1,
       "rostered": false
     }
@@ -48,12 +53,17 @@
       "name": "Christian Peverelli",
       "accepted": 1,
       "rostered": false
+    },
+    "UCNssyoLJiA2oB5xM7XjxmJA": {
+      "name": "Outskill",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
     "UCgNg3vwj3xt7QOrcIDaHdFg": {
       "name": "PolyMatter",
-      "accepted": 4,
+      "accepted": 5,
       "rostered": false
     },
     "UC-shwXXsAMe80fmxQ2NF8xg": {
@@ -77,12 +87,17 @@
       "name": "Beyond Survival",
       "accepted": 1,
       "rostered": false
+    },
+    "UCIMXKin1fXXCeq2UJePJEog": {
+      "name": "My Self Reliance",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "sports-stories": {
     "UCa1Xt9AmA9K7aqg4hgXV_3A": {
       "name": "TheSystematicPlayer",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     },
     "UCAQT5PJUvzCz-OXSiRcF1iQ": {
@@ -99,7 +114,7 @@
   "watch-dealing": {
     "UCv2sL-VAAMN8piWatCR_SdA": {
       "name": "Mr. Watchman",
-      "accepted": 5,
+      "accepted": 6,
       "rostered": false
     }
   },
@@ -128,6 +143,11 @@
       "name": "Dorian Todd",
       "accepted": 1,
       "rostered": false
+    },
+    "UCHNO7gF8VQmus_2gd6wbrwA": {
+      "name": "ALTco",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "science-aha": {
@@ -138,7 +158,7 @@
     },
     "UCoxcjq-8xIDTYp3uz647V5A": {
       "name": "Numberphile",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     }
   },
@@ -150,6 +170,11 @@
     },
     "UC778wwvO-duKZVKCuYRWhUA": {
       "name": "Markets By Motilal Oswal",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UC4mL7M6tR_Ye1dMEfKdfTHA": {
+      "name": "Nitin Bajaj",
       "accepted": 1,
       "rostered": false
     }
@@ -174,6 +199,11 @@
       "name": "Judy Norton",
       "accepted": 1,
       "rostered": false
+    },
+    "UCqib7wwPwWSieuHXlIAnY3g": {
+      "name": "Keibron Studio",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "tech-reviews": {
@@ -194,6 +224,18 @@
     },
     "UCAuaBtR8Qr-FRomAAhaD22w": {
       "name": "TotallydubbedHD",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCd6vEDS3SOhWbXZrxbrf_bw": {
+      "name": "SAMTIME",
+      "accepted": 1,
+      "rostered": false
+    }
+  },
+  "big-creators-standouts": {
+    "UC_gSotrFVZ_PiAxo3fTQVuQ": {
+      "name": "Magnus Midtbø",
       "accepted": 1,
       "rostered": false
     }

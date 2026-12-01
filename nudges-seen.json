@@ -19,6 +19,10 @@
     {
       "id": "build-family-tree",
       "date": "2026-11-29"
+    },
+    {
+      "id": "read-longform",
+      "date": "2026-11-30"
     }
   ],
   "cycle": [
@@ -26,6 +30,7 @@
     "new-restaurant",
     "sketch-product",
     "build-video-feed",
-    "build-family-tree"
+    "build-family-tree",
+    "read-longform"
   ]
 }
