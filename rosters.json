@@ -2,7 +2,7 @@
   "design-craft": {
     "UC_zQ777U6YTyatP3P1wi3xw": {
       "name": "NEVER TOO SMALL",
-      "accepted": 6,
+      "accepted": 7,
       "rostered": false
     },
     "UCc6L2C09Gs6euMoUyqiz02Q": {
@@ -58,12 +58,17 @@
       "name": "Outskill",
       "accepted": 1,
       "rostered": false
+    },
+    "UCruPFdKtGG8Oz5dvha6WWgA": {
+      "name": "Tristen O'Brien",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
     "UCgNg3vwj3xt7QOrcIDaHdFg": {
       "name": "PolyMatter",
-      "accepted": 5,
+      "accepted": 6,
       "rostered": false
     },
     "UC-shwXXsAMe80fmxQ2NF8xg": {
@@ -90,7 +95,7 @@
     },
     "UCIMXKin1fXXCeq2UJePJEog": {
       "name": "My Self Reliance",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     }
   },
@@ -102,7 +107,7 @@
     },
     "UCAQT5PJUvzCz-OXSiRcF1iQ": {
       "name": "More Than Athletes",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     },
     "UC0_J0Z6TpyB8KNYLZrlxECA": {
@@ -114,14 +119,14 @@
   "watch-dealing": {
     "UCv2sL-VAAMN8piWatCR_SdA": {
       "name": "Mr. Watchman",
-      "accepted": 6,
+      "accepted": 7,
       "rostered": false
     }
   },
   "clever-builds": {
     "UC2avWDLN1EI3r1RZ_dlSxCw": {
       "name": "Integza",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     },
     "UCtgFBqCne_ttTC7V-lMniBw": {
@@ -158,7 +163,7 @@
     },
     "UCoxcjq-8xIDTYp3uz647V5A": {
       "name": "Numberphile",
-      "accepted": 4,
+      "accepted": 5,
       "rostered": false
     }
   },
@@ -204,6 +209,11 @@
       "name": "Keibron Studio",
       "accepted": 1,
       "rostered": false
+    },
+    "UC3DkFux8Iv-aYnTRWzwaiBA": {
+      "name": "Peter McKinnon",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "tech-reviews": {
@@ -229,6 +239,11 @@
     },
     "UCd6vEDS3SOhWbXZrxbrf_bw": {
       "name": "SAMTIME",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCHbx9IUW7eCeJsC4sBCTNBA": {
+      "name": "iFixit",
       "accepted": 1,
       "rostered": false
     }
