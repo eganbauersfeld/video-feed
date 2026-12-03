@@ -2,7 +2,7 @@
   "design-craft": {
     "UC_zQ777U6YTyatP3P1wi3xw": {
       "name": "NEVER TOO SMALL",
-      "accepted": 7,
+      "accepted": 8,
       "rostered": false
     },
     "UCc6L2C09Gs6euMoUyqiz02Q": {
@@ -17,6 +17,11 @@
     },
     "UCkFuTMFrIc-7gG8K69MsuFA": {
       "name": "Impress Skills Worker",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCAiHha8DBKE_ZhRzXOyiThQ": {
+      "name": "JU Point ",
       "accepted": 1,
       "rostered": false
     }
@@ -36,12 +41,17 @@
       "name": "Urban Planner Explained",
       "accepted": 1,
       "rostered": false
+    },
+    "UCSb-xYOELhIqVr2n9s-b_4w": {
+      "name": "Linus Boman",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "claude-building": {
     "UCrDwWp7EBBv4NwvScIpBDOA": {
       "name": "Anthropic",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     },
     "UCxLzvFAUbpdNUIh0hGsEH0w": {
@@ -95,14 +105,14 @@
     },
     "UCIMXKin1fXXCeq2UJePJEog": {
       "name": "My Self Reliance",
-      "accepted": 2,
+      "accepted": 3,
       "rostered": false
     }
   },
   "sports-stories": {
     "UCa1Xt9AmA9K7aqg4hgXV_3A": {
       "name": "TheSystematicPlayer",
-      "accepted": 4,
+      "accepted": 5,
       "rostered": false
     },
     "UCAQT5PJUvzCz-OXSiRcF1iQ": {
@@ -119,14 +129,14 @@
   "watch-dealing": {
     "UCv2sL-VAAMN8piWatCR_SdA": {
       "name": "Mr. Watchman",
-      "accepted": 7,
+      "accepted": 8,
       "rostered": false
     }
   },
   "clever-builds": {
     "UC2avWDLN1EI3r1RZ_dlSxCw": {
       "name": "Integza",
-      "accepted": 2,
+      "accepted": 3,
       "rostered": false
     },
     "UCtgFBqCne_ttTC7V-lMniBw": {
@@ -163,7 +173,7 @@
     },
     "UCoxcjq-8xIDTYp3uz647V5A": {
       "name": "Numberphile",
-      "accepted": 5,
+      "accepted": 6,
       "rostered": false
     }
   },
@@ -180,6 +190,11 @@
     },
     "UC4mL7M6tR_Ye1dMEfKdfTHA": {
       "name": "Nitin Bajaj",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCrvchO1h6lWZAuGaa1LqX9Q": {
+      "name": "MoreMozi",
       "accepted": 1,
       "rostered": false
     }
@@ -212,7 +227,7 @@
     },
     "UC3DkFux8Iv-aYnTRWzwaiBA": {
       "name": "Peter McKinnon",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     }
   },
@@ -244,6 +259,11 @@
     },
     "UCHbx9IUW7eCeJsC4sBCTNBA": {
       "name": "iFixit",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCaPHWiExfUWaKsUtENLCv5w": {
+      "name": "Business Today",
       "accepted": 1,
       "rostered": false
     }

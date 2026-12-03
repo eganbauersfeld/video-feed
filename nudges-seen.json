@@ -27,6 +27,10 @@
     {
       "id": "german-phrases",
       "date": "2026-12-02"
+    },
+    {
+      "id": "phone-free-walk",
+      "date": "2026-12-03"
     }
   ],
   "cycle": [
@@ -36,6 +40,7 @@
     "build-video-feed",
     "build-family-tree",
     "read-longform",
-    "german-phrases"
+    "german-phrases",
+    "phone-free-walk"
   ]
 }
