@@ -31,6 +31,10 @@
     {
       "id": "phone-free-walk",
       "date": "2026-12-03"
+    },
+    {
+      "id": "call-family",
+      "date": "2026-12-04"
     }
   ],
   "cycle": [
@@ -41,6 +45,7 @@
     "build-family-tree",
     "read-longform",
     "german-phrases",
-    "phone-free-walk"
+    "phone-free-walk",
+    "call-family"
   ]
 }

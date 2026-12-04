@@ -2,7 +2,7 @@
   "design-craft": {
     "UC_zQ777U6YTyatP3P1wi3xw": {
       "name": "NEVER TOO SMALL",
-      "accepted": 8,
+      "accepted": 9,
       "rostered": false
     },
     "UCc6L2C09Gs6euMoUyqiz02Q": {
@@ -24,12 +24,17 @@
       "name": "JU Point ",
       "accepted": 1,
       "rostered": false
+    },
+    "UCJkUhZ4Zlk6HTmeV-M4q06g": {
+      "name": "SQUARERULE FURNITURE",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "design-ideas": {
     "UCFzr6ae9Uv-a_tCmHmkw49g": {
       "name": "Eric Strebel",
-      "accepted": 4,
+      "accepted": 5,
       "rostered": false
     },
     "UC6n8I1UDTKP1IWjQMg6_TwA": {
@@ -73,6 +78,11 @@
       "name": "Tristen O'Brien",
       "accepted": 1,
       "rostered": false
+    },
+    "UCKWaEZ-_VweaEx1j62do_vQ": {
+      "name": "IBM Technology",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
@@ -83,6 +93,11 @@
     },
     "UC-shwXXsAMe80fmxQ2NF8xg": {
       "name": "Dhandha Paisa Engine",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCtxnhpliXK2GhCPvJHie_Ww": {
+      "name": "UK Finance Simplified",
       "accepted": 1,
       "rostered": false
     }
@@ -105,7 +120,7 @@
     },
     "UCIMXKin1fXXCeq2UJePJEog": {
       "name": "My Self Reliance",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     }
   },
@@ -117,7 +132,7 @@
     },
     "UCAQT5PJUvzCz-OXSiRcF1iQ": {
       "name": "More Than Athletes",
-      "accepted": 2,
+      "accepted": 3,
       "rostered": false
     },
     "UC0_J0Z6TpyB8KNYLZrlxECA": {
@@ -129,7 +144,7 @@
   "watch-dealing": {
     "UCv2sL-VAAMN8piWatCR_SdA": {
       "name": "Mr. Watchman",
-      "accepted": 8,
+      "accepted": 9,
       "rostered": false
     }
   },
@@ -163,6 +178,11 @@
       "name": "ALTco",
       "accepted": 1,
       "rostered": false
+    },
+    "UCGLXjNTLto9N5KgInF4aDbg": {
+      "name": "Mahdi Designs",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "science-aha": {
@@ -173,7 +193,7 @@
     },
     "UCoxcjq-8xIDTYp3uz647V5A": {
       "name": "Numberphile",
-      "accepted": 6,
+      "accepted": 7,
       "rostered": false
     }
   },
@@ -195,7 +215,7 @@
     },
     "UCrvchO1h6lWZAuGaa1LqX9Q": {
       "name": "MoreMozi",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     }
   },
@@ -227,7 +247,7 @@
     },
     "UC3DkFux8Iv-aYnTRWzwaiBA": {
       "name": "Peter McKinnon",
-      "accepted": 2,
+      "accepted": 3,
       "rostered": false
     }
   },
@@ -264,6 +284,11 @@
     },
     "UCaPHWiExfUWaKsUtENLCv5w": {
       "name": "Business Today",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCiJ7alz4sKCtl7vz_axzH2w": {
+      "name": "Techie Bist",
       "accepted": 1,
       "rostered": false
     }
