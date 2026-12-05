@@ -35,6 +35,10 @@
     {
       "id": "call-family",
       "date": "2026-12-04"
+    },
+    {
+      "id": "ski-day-plan",
+      "date": "2026-12-05"
     }
   ],
   "cycle": [
@@ -46,6 +50,7 @@
     "read-longform",
     "german-phrases",
     "phone-free-walk",
-    "call-family"
+    "call-family",
+    "ski-day-plan"
   ]
 }
