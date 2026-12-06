@@ -2,7 +2,7 @@
   "design-craft": {
     "UC_zQ777U6YTyatP3P1wi3xw": {
       "name": "NEVER TOO SMALL",
-      "accepted": 10,
+      "accepted": 11,
       "rostered": false
     },
     "UCc6L2C09Gs6euMoUyqiz02Q": {
@@ -34,12 +34,17 @@
       "name": "A Micro Apartment Life",
       "accepted": 1,
       "rostered": false
+    },
+    "UCIEMDMUUeN19mozbGDw9VLA": {
+      "name": "66Wallet",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "design-ideas": {
     "UCFzr6ae9Uv-a_tCmHmkw49g": {
       "name": "Eric Strebel",
-      "accepted": 6,
+      "accepted": 7,
       "rostered": false
     },
     "UC6n8I1UDTKP1IWjQMg6_TwA": {
@@ -88,6 +93,11 @@
       "name": "IBM Technology",
       "accepted": 1,
       "rostered": false
+    },
+    "UCyAY55mVqpUOrEPz_OoA3yA": {
+      "name": "Johnathan Mo",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
@@ -103,6 +113,11 @@
     },
     "UCtxnhpliXK2GhCPvJHie_Ww": {
       "name": "UK Finance Simplified",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCIYLOcEUX6TbBo7HQVF2PKA": {
+      "name": "9 News Australia",
       "accepted": 1,
       "rostered": false
     }
@@ -125,14 +140,14 @@
     },
     "UCIMXKin1fXXCeq2UJePJEog": {
       "name": "My Self Reliance",
-      "accepted": 5,
+      "accepted": 6,
       "rostered": false
     }
   },
   "sports-stories": {
     "UCa1Xt9AmA9K7aqg4hgXV_3A": {
       "name": "TheSystematicPlayer",
-      "accepted": 5,
+      "accepted": 6,
       "rostered": false
     },
     "UCAQT5PJUvzCz-OXSiRcF1iQ": {
@@ -149,7 +164,7 @@
   "watch-dealing": {
     "UCv2sL-VAAMN8piWatCR_SdA": {
       "name": "Mr. Watchman",
-      "accepted": 10,
+      "accepted": 11,
       "rostered": false
     }
   },
@@ -171,7 +186,7 @@
     },
     "UCj1VqrHhDte54oLgPG4xpuQ": {
       "name": "Stuff Made Here",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     },
     "UC72YiYkvqzR1wqClJKtISnQ": {
@@ -210,6 +225,11 @@
       "name": "World Science Festival",
       "accepted": 1,
       "rostered": false
+    },
+    "UCYO_jab_esuFRV4b17AJtAw": {
+      "name": "3Blue1Brown",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "small-business": {
@@ -231,6 +251,11 @@
     "UCrvchO1h6lWZAuGaa1LqX9Q": {
       "name": "MoreMozi",
       "accepted": 3,
+      "rostered": false
+    },
+    "UChFahjDeMBV67DSXiF5pwBA": {
+      "name": "UpFlip",
+      "accepted": 1,
       "rostered": false
     }
   },
@@ -263,6 +288,11 @@
     "UC3DkFux8Iv-aYnTRWzwaiBA": {
       "name": "Peter McKinnon",
       "accepted": 4,
+      "rostered": false
+    },
+    "UCLE9WBR_kzt7IdFYVx5TGnA": {
+      "name": "Lennard Smith",
+      "accepted": 1,
       "rostered": false
     }
   },
@@ -309,6 +339,11 @@
     },
     "UCuvkAv-1r8TpQwle0VSIgBA": {
       "name": "Scott Hardesty ",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCdoDYkupTElV62K7ttA_E4w": {
+      "name": "TechBar",
       "accepted": 1,
       "rostered": false
     }

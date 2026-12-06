@@ -39,6 +39,10 @@
     {
       "id": "ski-day-plan",
       "date": "2026-12-05"
+    },
+    {
+      "id": "peru-packing",
+      "date": "2026-12-06"
     }
   ],
   "cycle": [
@@ -51,6 +55,7 @@
     "german-phrases",
     "phone-free-walk",
     "call-family",
-    "ski-day-plan"
+    "ski-day-plan",
+    "peru-packing"
   ]
 }
