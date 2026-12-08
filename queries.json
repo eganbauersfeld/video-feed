@@ -17,9 +17,9 @@
       "designing a lamp from sketch to prototype|relevance": "2026-12-06",
       "handmade leather wallet process|relevance": "2026-12-06",
       "architect designs tiny apartment|relevance": "2026-12-06",
-      "designing a lamp from sketch to prototype|viewCount": "2026-11-30",
-      "handmade leather wallet process|viewCount": "2026-11-30",
-      "architect designs tiny apartment|viewCount": "2026-11-30"
+      "designing a lamp from sketch to prototype|viewCount": "2026-12-07",
+      "handmade leather wallet process|viewCount": "2026-12-07",
+      "architect designs tiny apartment|viewCount": "2026-12-07"
     }
   },
   "design-ideas": {
@@ -40,9 +40,9 @@
       "industrial design process from sketch to product|relevance": "2026-12-06",
       "how cities are designed explained|relevance": "2026-12-06",
       "the hidden design of|relevance": "2026-12-06",
-      "industrial design process from sketch to product|viewCount": "2026-11-30",
-      "how cities are designed explained|viewCount": "2026-11-30",
-      "the hidden design of|viewCount": "2026-11-30"
+      "industrial design process from sketch to product|viewCount": "2026-12-07",
+      "how cities are designed explained|viewCount": "2026-12-07",
+      "the hidden design of|viewCount": "2026-12-07"
     }
   },
   "business-strategy": {
@@ -51,8 +51,8 @@
       "why this company failed explained|relevance": "2026-12-06",
       "business model breakdown|relevance": "2026-12-06",
       "how this company actually makes money|relevance": "2026-12-02",
-      "why this company failed explained|viewCount": "2026-12-02",
-      "business model breakdown|viewCount": "2026-12-02",
+      "why this company failed explained|viewCount": "2026-12-07",
+      "business model breakdown|viewCount": "2026-12-07",
       "how this company actually makes money|viewCount": "2026-12-03",
       "the strategy behind|relevance": "2026-12-03",
       "how this company dominates its market|relevance": "2026-12-03",
@@ -63,7 +63,7 @@
       "why this brand collapsed|relevance": "2026-12-05",
       "supply chain explained|relevance": "2026-12-05",
       "why this brand collapsed|viewCount": "2026-12-06",
-      "supply chain explained|viewCount": "2026-11-30"
+      "supply chain explained|viewCount": "2026-12-07"
     }
   },
   "claude-building": {
@@ -72,8 +72,8 @@
       "claude code workflow|relevance": "2026-12-06",
       "building an app with claude code|relevance": "2026-12-06",
       "claude code tips from real projects|relevance": "2026-12-02",
-      "claude code workflow|viewCount": "2026-12-02",
-      "building an app with claude code|viewCount": "2026-12-02",
+      "claude code workflow|viewCount": "2026-12-07",
+      "building an app with claude code|viewCount": "2026-12-07",
       "claude code tips from real projects|viewCount": "2026-12-03",
       "anthropic claude tutorial|relevance": "2026-12-03",
       "claude code agents workflow|relevance": "2026-12-03",
@@ -84,7 +84,7 @@
       "advanced claude code techniques|relevance": "2026-12-05",
       "mcp server tutorial claude|relevance": "2026-12-05",
       "advanced claude code techniques|viewCount": "2026-12-06",
-      "mcp server tutorial claude|viewCount": "2026-11-30"
+      "mcp server tutorial claude|viewCount": "2026-12-07"
     }
   },
   "clever-builds": {
@@ -105,9 +105,9 @@
       "building a robot that can|relevance": "2026-12-06",
       "engineering a mechanism that shouldn't work|relevance": "2026-12-06",
       "3d printed mechanism invention|relevance": "2026-12-06",
-      "building a robot that can|viewCount": "2026-11-30",
-      "engineering a mechanism that shouldn't work|viewCount": "2026-11-30",
-      "3d printed mechanism invention|viewCount": "2026-11-30"
+      "building a robot that can|viewCount": "2026-12-07",
+      "engineering a mechanism that shouldn't work|viewCount": "2026-12-07",
+      "3d printed mechanism invention|viewCount": "2026-12-07"
     }
   },
   "science-aha": {
@@ -118,11 +118,11 @@
       "math puzzle with surprising answer|relevance": "2026-12-06",
       "counterintuitive physics experiment|viewCount": "2026-12-05",
       "why does this happen physics explained|viewCount": "2026-12-06",
-      "math puzzle with surprising answer|viewCount": "2026-12-02",
-      "slow motion science explained|relevance": "2026-12-02",
+      "math puzzle with surprising answer|viewCount": "2026-12-07",
+      "slow motion science explained|relevance": "2026-12-07",
       "the paradox that confused mathematicians|relevance": "2026-12-03",
       "physics demo that looks impossible|relevance": "2026-12-03",
-      "slow motion science explained|viewCount": "2026-12-03",
+      "slow motion science explained|viewCount": "2026-12-07",
       "the paradox that confused mathematicians|viewCount": "2026-12-04",
       "physics demo that looks impossible|viewCount": "2026-12-04",
       "why this experiment works|relevance": "2026-12-05",
@@ -137,11 +137,11 @@
       "camping in a strange place|relevance": "2026-12-06",
       "building a cabin alone in the woods|viewCount": "2026-12-05",
       "fixing an old snowmobile alaska|viewCount": "2026-12-06",
-      "camping in a strange place|viewCount": "2026-12-02",
-      "off grid project vlog|relevance": "2026-12-02",
+      "camping in a strange place|viewCount": "2026-12-07",
+      "off grid project vlog|relevance": "2026-12-07",
       "building an off grid cabin alone|relevance": "2026-12-03",
       "restoring an abandoned truck in the woods|relevance": "2026-12-03",
-      "off grid project vlog|viewCount": "2026-12-03",
+      "off grid project vlog|viewCount": "2026-12-07",
       "building an off grid cabin alone|viewCount": "2026-12-04",
       "restoring an abandoned truck in the woods|viewCount": "2026-12-04",
       "winter camping in a homemade shelter|relevance": "2026-12-05",
@@ -156,11 +156,11 @@
       "making of a short film|relevance": "2026-12-06",
       "how we shot this scene behind the scenes|viewCount": "2026-12-05",
       "cinematography breakdown|viewCount": "2026-12-06",
-      "making of a short film|viewCount": "2026-12-02",
-      "filmmaker vlog story|relevance": "2026-12-02",
+      "making of a short film|viewCount": "2026-12-07",
+      "filmmaker vlog story|relevance": "2026-12-07",
       "how this one take shot was filmed|relevance": "2026-12-03",
       "editing breakdown of a short film|relevance": "2026-12-03",
-      "filmmaker vlog story|viewCount": "2026-12-03",
+      "filmmaker vlog story|viewCount": "2026-12-07",
       "how this one take shot was filmed|viewCount": "2026-12-04",
       "editing breakdown of a short film|viewCount": "2026-12-04",
       "filmmaker tells a story in one day|relevance": "2026-12-05",
@@ -175,11 +175,11 @@
       "I tried to save a failing business|relevance": "2026-12-06",
       "small business revenue breakdown owner|viewCount": "2026-12-05",
       "how much does a restaurant make|viewCount": "2026-12-06",
-      "I tried to save a failing business|viewCount": "2026-12-02",
-      "trades business profit margins|relevance": "2026-12-02",
+      "I tried to save a failing business|viewCount": "2026-12-07",
+      "trades business profit margins|relevance": "2026-12-07",
       "how much money does a coffee shop make|relevance": "2026-12-03",
       "running a small bakery real numbers|relevance": "2026-12-03",
-      "trades business profit margins|viewCount": "2026-12-03",
+      "trades business profit margins|viewCount": "2026-12-07",
       "how much money does a coffee shop make|viewCount": "2026-12-04",
       "running a small bakery real numbers|viewCount": "2026-12-04",
       "food truck owner revenue breakdown|relevance": "2026-12-05",
@@ -194,11 +194,11 @@
       "table tennis pro story|relevance": "2026-12-06",
       "the untold story of athlete|viewCount": "2026-12-05",
       "F1 rivalry explained|viewCount": "2026-12-06",
-      "table tennis pro story|viewCount": "2026-12-02",
-      "how this team built a dynasty|relevance": "2026-12-02",
+      "table tennis pro story|viewCount": "2026-12-07",
+      "how this team built a dynasty|relevance": "2026-12-07",
       "the story behind F1's greatest rivalry|relevance": "2026-12-03",
       "untold story of an NBA legend|relevance": "2026-12-03",
-      "how this team built a dynasty|viewCount": "2026-12-03",
+      "how this team built a dynasty|viewCount": "2026-12-07",
       "the story behind F1's greatest rivalry|viewCount": "2026-12-04",
       "untold story of an NBA legend|viewCount": "2026-12-04",
       "how table tennis pros train|relevance": "2026-12-05",
@@ -213,11 +213,11 @@
       "is this watch fake dealer|relevance": "2026-12-06",
       "flipping a rolex profit|viewCount": "2026-12-05",
       "watch dealer negotiation|viewCount": "2026-12-06",
-      "is this watch fake dealer|viewCount": "2026-12-02",
-      "history of watch brand|relevance": "2026-12-02",
+      "is this watch fake dealer|viewCount": "2026-12-07",
+      "history of watch brand|relevance": "2026-12-07",
       "watch dealer buying a rolex|relevance": "2026-12-03",
       "is this rolex real or fake|relevance": "2026-12-03",
-      "history of watch brand|viewCount": "2026-12-03",
+      "history of watch brand|viewCount": "2026-12-07",
       "watch dealer buying a rolex|viewCount": "2026-12-04",
       "is this rolex real or fake|viewCount": "2026-12-04",
       "how this watch brand started|relevance": "2026-12-05",
@@ -230,8 +230,8 @@
       "honest review after one month|relevance": "2026-12-06",
       "the problem with this phone|relevance": "2026-12-06",
       "why this product failed|relevance": "2026-12-02",
-      "honest review after one month|viewCount": "2026-12-02",
-      "the problem with this phone|viewCount": "2026-12-02",
+      "honest review after one month|viewCount": "2026-12-07",
+      "the problem with this phone|viewCount": "2026-12-07",
       "why this product failed|viewCount": "2026-12-03",
       "laptop review design|relevance": "2026-12-03",
       "how this company changed tech|relevance": "2026-12-03",
@@ -242,7 +242,7 @@
       "why this laptop matters|relevance": "2026-12-05",
       "the best designed phone right now|relevance": "2026-12-05",
       "why this laptop matters|viewCount": "2026-12-06",
-      "the best designed phone right now|viewCount": "2026-11-30"
+      "the best designed phone right now|viewCount": "2026-12-07"
     }
   },
   "big-creators-standouts": {
@@ -251,9 +251,9 @@
       "MrBeast new video|relevance": "2026-12-06",
       "Jesse James West|relevance": "2026-12-06",
       "Magnus Midtbø|relevance": "2026-12-06",
-      "MrBeast new video|viewCount": "2026-12-05",
-      "Jesse James West|viewCount": "2026-12-05",
-      "Magnus Midtbø|viewCount": "2026-12-05"
+      "MrBeast new video|viewCount": "2026-12-07",
+      "Jesse James West|viewCount": "2026-12-07",
+      "Magnus Midtbø|viewCount": "2026-12-07"
     }
   }
 }

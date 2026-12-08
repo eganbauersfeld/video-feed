@@ -43,6 +43,10 @@
     {
       "id": "peru-packing",
       "date": "2026-12-06"
+    },
+    {
+      "id": "cook-new",
+      "date": "2026-12-07"
     }
   ],
   "cycle": [
@@ -56,6 +60,7 @@
     "phone-free-walk",
     "call-family",
     "ski-day-plan",
-    "peru-packing"
+    "peru-packing",
+    "cook-new"
   ]
 }

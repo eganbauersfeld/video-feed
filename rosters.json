@@ -2,7 +2,7 @@
   "design-craft": {
     "UC_zQ777U6YTyatP3P1wi3xw": {
       "name": "NEVER TOO SMALL",
-      "accepted": 11,
+      "accepted": 12,
       "rostered": false
     },
     "UCc6L2C09Gs6euMoUyqiz02Q": {
@@ -37,14 +37,14 @@
     },
     "UCIEMDMUUeN19mozbGDw9VLA": {
       "name": "66Wallet",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     }
   },
   "design-ideas": {
     "UCFzr6ae9Uv-a_tCmHmkw49g": {
       "name": "Eric Strebel",
-      "accepted": 7,
+      "accepted": 8,
       "rostered": false
     },
     "UC6n8I1UDTKP1IWjQMg6_TwA": {
@@ -71,7 +71,7 @@
     },
     "UCxLzvFAUbpdNUIh0hGsEH0w": {
       "name": "Sharbel A.",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     },
     "UCrJrY9gMcbRL2APnFCXiuBQ": {
@@ -120,6 +120,11 @@
       "name": "9 News Australia",
       "accepted": 1,
       "rostered": false
+    },
+    "UC9RM-iSvTu1uPJb8X5yp3EQ": {
+      "name": "Wendover Productions",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "wild-projects": {
@@ -130,7 +135,7 @@
     },
     "UCMIjEnXruVHtvgSVf6TgfUg": {
       "name": "Wranglerstar",
-      "accepted": 2,
+      "accepted": 3,
       "rostered": false
     },
     "UCuFptQhYGG584OSbY1-gIyQ": {
@@ -152,7 +157,7 @@
     },
     "UCAQT5PJUvzCz-OXSiRcF1iQ": {
       "name": "More Than Athletes",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     },
     "UC0_J0Z6TpyB8KNYLZrlxECA": {
@@ -164,7 +169,7 @@
   "watch-dealing": {
     "UCv2sL-VAAMN8piWatCR_SdA": {
       "name": "Mr. Watchman",
-      "accepted": 11,
+      "accepted": 12,
       "rostered": false
     }
   },
@@ -208,6 +213,11 @@
       "name": "SimonLemon",
       "accepted": 1,
       "rostered": false
+    },
+    "UCApyMn4sFFQ3acDcAIA2tOA": {
+      "name": "MaizentUP",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "science-aha": {
@@ -230,6 +240,11 @@
       "name": "3Blue1Brown",
       "accepted": 1,
       "rostered": false
+    },
+    "UC415bOPUcGSamy543abLmRA": {
+      "name": "Cleo Abram",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "small-business": {
@@ -250,7 +265,7 @@
     },
     "UCrvchO1h6lWZAuGaa1LqX9Q": {
       "name": "MoreMozi",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     },
     "UChFahjDeMBV67DSXiF5pwBA": {
@@ -292,6 +307,11 @@
     },
     "UCLE9WBR_kzt7IdFYVx5TGnA": {
       "name": "Lennard Smith",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCtR2ZYNAwcaOUzOVS-N99CA": {
+      "name": "Jiya Kapur Films",
       "accepted": 1,
       "rostered": false
     }
@@ -344,6 +364,11 @@
     },
     "UCdoDYkupTElV62K7ttA_E4w": {
       "name": "TechBar",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCXuqSBlHAE6Xw-yeJA0Tunw": {
+      "name": "Linus Tech Tips",
       "accepted": 1,
       "rostered": false
     }
