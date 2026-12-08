@@ -2,7 +2,7 @@
   "design-craft": {
     "UC_zQ777U6YTyatP3P1wi3xw": {
       "name": "NEVER TOO SMALL",
-      "accepted": 12,
+      "accepted": 13,
       "rostered": false
     },
     "UCc6L2C09Gs6euMoUyqiz02Q": {
@@ -66,7 +66,7 @@
   "claude-building": {
     "UCrDwWp7EBBv4NwvScIpBDOA": {
       "name": "Anthropic",
-      "accepted": 4,
+      "accepted": 5,
       "rostered": false
     },
     "UCxLzvFAUbpdNUIh0hGsEH0w": {
@@ -125,6 +125,11 @@
       "name": "Wendover Productions",
       "accepted": 1,
       "rostered": false
+    },
+    "UCIALMKvObZNtJ6AmdCLP7Lg": {
+      "name": "Bloomberg Television",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "wild-projects": {
@@ -145,7 +150,7 @@
     },
     "UCIMXKin1fXXCeq2UJePJEog": {
       "name": "My Self Reliance",
-      "accepted": 6,
+      "accepted": 7,
       "rostered": false
     }
   },
@@ -164,12 +169,22 @@
       "name": "Raftar Sports",
       "accepted": 2,
       "rostered": false
+    },
+    "UCHjGbydKcvMmgqQLYlanAtA": {
+      "name": "IntoTheFormula",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "watch-dealing": {
     "UCv2sL-VAAMN8piWatCR_SdA": {
       "name": "Mr. Watchman",
       "accepted": 12,
+      "rostered": false
+    },
+    "UCe1kfRRCvtELtPQW82y7HZg": {
+      "name": "Lady Luxe",
+      "accepted": 1,
       "rostered": false
     }
   },
@@ -218,6 +233,11 @@
       "name": "MaizentUP",
       "accepted": 1,
       "rostered": false
+    },
+    "UCLqQ5m7AXj_oyUvLZPsts0Q": {
+      "name": "Hands On Katie",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "science-aha": {
@@ -228,7 +248,7 @@
     },
     "UCoxcjq-8xIDTYp3uz647V5A": {
       "name": "Numberphile",
-      "accepted": 7,
+      "accepted": 8,
       "rostered": false
     },
     "UCShHFwKyhcDo3g7hr4f1R8A": {
@@ -265,7 +285,7 @@
     },
     "UCrvchO1h6lWZAuGaa1LqX9Q": {
       "name": "MoreMozi",
-      "accepted": 4,
+      "accepted": 5,
       "rostered": false
     },
     "UChFahjDeMBV67DSXiF5pwBA": {
@@ -312,6 +332,11 @@
     },
     "UCtR2ZYNAwcaOUzOVS-N99CA": {
       "name": "Jiya Kapur Films",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCYdEM4GL_lD7gcWi5-raRPQ": {
+      "name": "MANJESH VFX EDITs",
       "accepted": 1,
       "rostered": false
     }
@@ -369,6 +394,11 @@
     },
     "UCXuqSBlHAE6Xw-yeJA0Tunw": {
       "name": "Linus Tech Tips",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCvfUcuSDNOoFsAPsiGdaGPg": {
+      "name": "NotebookcheckReviews",
       "accepted": 1,
       "rostered": false
     }
