@@ -2,7 +2,7 @@
   "design-craft": {
     "UC_zQ777U6YTyatP3P1wi3xw": {
       "name": "NEVER TOO SMALL",
-      "accepted": 13,
+      "accepted": 14,
       "rostered": false
     },
     "UCc6L2C09Gs6euMoUyqiz02Q": {
@@ -39,6 +39,11 @@
       "name": "66Wallet",
       "accepted": 2,
       "rostered": false
+    },
+    "UCGznz4NfW5iymkvn1l40qyA": {
+      "name": "Simon Squibb",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "design-ideas": {
@@ -59,7 +64,7 @@
     },
     "UCSb-xYOELhIqVr2n9s-b_4w": {
       "name": "Linus Boman",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     }
   },
@@ -98,6 +103,11 @@
       "name": "Johnathan Mo",
       "accepted": 1,
       "rostered": false
+    },
+    "UCWtG2h1I4hyUudSsIBw1cwA": {
+      "name": "RANAsVFX",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
@@ -130,6 +140,11 @@
       "name": "Bloomberg Television",
       "accepted": 1,
       "rostered": false
+    },
+    "UCHqkXbgqrDrDVInBMSoGQgQ": {
+      "name": "The Daily Signal",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "wild-projects": {
@@ -150,7 +165,7 @@
     },
     "UCIMXKin1fXXCeq2UJePJEog": {
       "name": "My Self Reliance",
-      "accepted": 7,
+      "accepted": 8,
       "rostered": false
     }
   },
@@ -172,7 +187,7 @@
     },
     "UCHjGbydKcvMmgqQLYlanAtA": {
       "name": "IntoTheFormula",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     }
   },
@@ -184,6 +199,11 @@
     },
     "UCe1kfRRCvtELtPQW82y7HZg": {
       "name": "Lady Luxe",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UC8lrVvCgMyST-MDQ9C1_haQ": {
+      "name": "TheDubaiExpat",
       "accepted": 1,
       "rostered": false
     }
@@ -236,6 +256,11 @@
     },
     "UCLqQ5m7AXj_oyUvLZPsts0Q": {
       "name": "Hands On Katie",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCx5gZRw80l3-qQeh8VyirMA": {
+      "name": "Maisteer",
       "accepted": 1,
       "rostered": false
     }
@@ -292,6 +317,11 @@
       "name": "UpFlip",
       "accepted": 1,
       "rostered": false
+    },
+    "UCcyq283he07B7_KUX07mmtA": {
+      "name": "Business Insider",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "story-and-craft-of-film": {
@@ -337,6 +367,11 @@
     },
     "UCYdEM4GL_lD7gcWi5-raRPQ": {
       "name": "MANJESH VFX EDITs",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UC3DOMNPaR3_YihbzMsOJKQw": {
+      "name": "STREAM WARS",
       "accepted": 1,
       "rostered": false
     }
@@ -399,6 +434,11 @@
     },
     "UCvfUcuSDNOoFsAPsiGdaGPg": {
       "name": "NotebookcheckReviews",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCwffSP9kO8pMZVr1Ugqvbzw": {
+      "name": "HTX Studio",
       "accepted": 1,
       "rostered": false
     }

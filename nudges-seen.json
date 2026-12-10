@@ -51,6 +51,10 @@
     {
       "id": "board-game",
       "date": "2026-12-08"
+    },
+    {
+      "id": "sew",
+      "date": "2026-12-09"
     }
   ],
   "cycle": [
@@ -66,6 +70,7 @@
     "ski-day-plan",
     "peru-packing",
     "cook-new",
-    "board-game"
+    "board-game",
+    "sew"
   ]
 }
