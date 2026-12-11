@@ -55,6 +55,10 @@
     {
       "id": "sew",
       "date": "2026-12-09"
+    },
+    {
+      "id": "munich-plan",
+      "date": "2026-12-10"
     }
   ],
   "cycle": [
@@ -71,6 +75,7 @@
     "peru-packing",
     "cook-new",
     "board-game",
-    "sew"
+    "sew",
+    "munich-plan"
   ]
 }

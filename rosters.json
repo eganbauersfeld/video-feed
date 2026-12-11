@@ -2,7 +2,7 @@
   "design-craft": {
     "UC_zQ777U6YTyatP3P1wi3xw": {
       "name": "NEVER TOO SMALL",
-      "accepted": 14,
+      "accepted": 15,
       "rostered": false
     },
     "UCc6L2C09Gs6euMoUyqiz02Q": {
@@ -32,7 +32,7 @@
     },
     "UCjaLUGRWgHoYKNX7FYch-cA": {
       "name": "A Micro Apartment Life",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     },
     "UCIEMDMUUeN19mozbGDw9VLA": {
@@ -64,14 +64,14 @@
     },
     "UCSb-xYOELhIqVr2n9s-b_4w": {
       "name": "Linus Boman",
-      "accepted": 2,
+      "accepted": 3,
       "rostered": false
     }
   },
   "claude-building": {
     "UCrDwWp7EBBv4NwvScIpBDOA": {
       "name": "Anthropic",
-      "accepted": 5,
+      "accepted": 6,
       "rostered": false
     },
     "UCxLzvFAUbpdNUIh0hGsEH0w": {
@@ -145,6 +145,11 @@
       "name": "The Daily Signal",
       "accepted": 1,
       "rostered": false
+    },
+    "UCE-1Z0g4MmzyRMPdaQewwBA": {
+      "name": "Bgo",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "wild-projects": {
@@ -165,7 +170,7 @@
     },
     "UCIMXKin1fXXCeq2UJePJEog": {
       "name": "My Self Reliance",
-      "accepted": 8,
+      "accepted": 9,
       "rostered": false
     }
   },
@@ -187,7 +192,7 @@
     },
     "UCHjGbydKcvMmgqQLYlanAtA": {
       "name": "IntoTheFormula",
-      "accepted": 2,
+      "accepted": 3,
       "rostered": false
     }
   },
@@ -206,12 +211,17 @@
       "name": "TheDubaiExpat",
       "accepted": 1,
       "rostered": false
+    },
+    "UC0DdCN7cg8XauXP7c9ftymg": {
+      "name": "The Swiss Explainer",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "clever-builds": {
     "UC2avWDLN1EI3r1RZ_dlSxCw": {
       "name": "Integza",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     },
     "UCtgFBqCne_ttTC7V-lMniBw": {
@@ -352,7 +362,7 @@
     },
     "UC3DkFux8Iv-aYnTRWzwaiBA": {
       "name": "Peter McKinnon",
-      "accepted": 4,
+      "accepted": 5,
       "rostered": false
     },
     "UCLE9WBR_kzt7IdFYVx5TGnA": {
@@ -439,6 +449,11 @@
     },
     "UCwffSP9kO8pMZVr1Ugqvbzw": {
       "name": "HTX Studio",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCUUNkL6Wke6i0P6funa7wdQ": {
+      "name": "AppleInsider",
       "accepted": 1,
       "rostered": false
     }
