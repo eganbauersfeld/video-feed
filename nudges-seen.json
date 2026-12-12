@@ -59,6 +59,10 @@
     {
       "id": "munich-plan",
       "date": "2026-12-10"
+    },
+    {
+      "id": "ping-pong-real",
+      "date": "2026-12-11"
     }
   ],
   "cycle": [
@@ -76,6 +80,7 @@
     "cook-new",
     "board-game",
     "sew",
-    "munich-plan"
+    "munich-plan",
+    "ping-pong-real"
   ]
 }

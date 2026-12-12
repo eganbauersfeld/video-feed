@@ -2,7 +2,7 @@
   "design-craft": {
     "UC_zQ777U6YTyatP3P1wi3xw": {
       "name": "NEVER TOO SMALL",
-      "accepted": 15,
+      "accepted": 16,
       "rostered": false
     },
     "UCc6L2C09Gs6euMoUyqiz02Q": {
@@ -44,6 +44,11 @@
       "name": "Simon Squibb",
       "accepted": 1,
       "rostered": false
+    },
+    "UCO5-gofb4X7_PSotemtttiw": {
+      "name": "HomeInspire",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "design-ideas": {
@@ -66,12 +71,17 @@
       "name": "Linus Boman",
       "accepted": 3,
       "rostered": false
+    },
+    "UCYAm24PkejQR2xMgJgn7xwg": {
+      "name": "Stewart Hicks",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "claude-building": {
     "UCrDwWp7EBBv4NwvScIpBDOA": {
       "name": "Anthropic",
-      "accepted": 6,
+      "accepted": 7,
       "rostered": false
     },
     "UCxLzvFAUbpdNUIh0hGsEH0w": {
@@ -113,7 +123,7 @@
   "business-strategy": {
     "UCgNg3vwj3xt7QOrcIDaHdFg": {
       "name": "PolyMatter",
-      "accepted": 7,
+      "accepted": 8,
       "rostered": false
     },
     "UC-shwXXsAMe80fmxQ2NF8xg": {
@@ -172,6 +182,11 @@
       "name": "My Self Reliance",
       "accepted": 9,
       "rostered": false
+    },
+    "UCjvOsXZ-UOSIkAJSu_i_6kQ": {
+      "name": "Polissya Bushcraft ENG",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "sports-stories": {
@@ -192,7 +207,7 @@
     },
     "UCHjGbydKcvMmgqQLYlanAtA": {
       "name": "IntoTheFormula",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     }
   },
@@ -214,6 +229,11 @@
     },
     "UC0DdCN7cg8XauXP7c9ftymg": {
       "name": "The Swiss Explainer",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UC_vj11sQQNK0nKsd3ck7k8w": {
+      "name": "Watch Realist",
       "accepted": 1,
       "rostered": false
     }
@@ -273,6 +293,11 @@
       "name": "Maisteer",
       "accepted": 1,
       "rostered": false
+    },
+    "UCBLw-HTM5BQc_FVvZ4MOHRQ": {
+      "name": "SoftsWeb",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "science-aha": {
@@ -300,6 +325,11 @@
       "name": "Cleo Abram",
       "accepted": 1,
       "rostered": false
+    },
+    "UCHnyfMqiRRG1u-2MsSQLbXA": {
+      "name": "Veritasium",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "small-business": {
@@ -320,7 +350,7 @@
     },
     "UCrvchO1h6lWZAuGaa1LqX9Q": {
       "name": "MoreMozi",
-      "accepted": 5,
+      "accepted": 6,
       "rostered": false
     },
     "UChFahjDeMBV67DSXiF5pwBA": {
@@ -384,12 +414,17 @@
       "name": "STREAM WARS",
       "accepted": 1,
       "rostered": false
+    },
+    "UCg-G_F6NwzpjCo-XYXEY7Xg": {
+      "name": "Snap Entertainment Venture",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "tech-reviews": {
     "UCgDqL4yzXb4BflimZaxL4Vg": {
       "name": "Andrew Ethan Zeng",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     },
     "UCZ9ve2-MwPBB5M02ZbMN8Kw": {
