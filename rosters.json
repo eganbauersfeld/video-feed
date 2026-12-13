@@ -2,7 +2,7 @@
   "design-craft": {
     "UC_zQ777U6YTyatP3P1wi3xw": {
       "name": "NEVER TOO SMALL",
-      "accepted": 16,
+      "accepted": 17,
       "rostered": false
     },
     "UCc6L2C09Gs6euMoUyqiz02Q": {
@@ -12,7 +12,7 @@
     },
     "UCAbAsEZ-0LccTNbl8r-3EaQ": {
       "name": "Scott Yu-Jan",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     },
     "UCkFuTMFrIc-7gG8K69MsuFA": {
@@ -69,7 +69,7 @@
     },
     "UCSb-xYOELhIqVr2n9s-b_4w": {
       "name": "Linus Boman",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     },
     "UCYAm24PkejQR2xMgJgn7xwg": {
@@ -118,12 +118,17 @@
       "name": "RANAsVFX",
       "accepted": 1,
       "rostered": false
+    },
+    "UCIZmRlV_wjS8jFQTbRxCV4g": {
+      "name": "Lukas Margerie",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
     "UCgNg3vwj3xt7QOrcIDaHdFg": {
       "name": "PolyMatter",
-      "accepted": 8,
+      "accepted": 9,
       "rostered": false
     },
     "UC-shwXXsAMe80fmxQ2NF8xg": {
@@ -180,7 +185,7 @@
     },
     "UCIMXKin1fXXCeq2UJePJEog": {
       "name": "My Self Reliance",
-      "accepted": 9,
+      "accepted": 10,
       "rostered": false
     },
     "UCjvOsXZ-UOSIkAJSu_i_6kQ": {
@@ -197,7 +202,7 @@
     },
     "UCAQT5PJUvzCz-OXSiRcF1iQ": {
       "name": "More Than Athletes",
-      "accepted": 4,
+      "accepted": 5,
       "rostered": false
     },
     "UC0_J0Z6TpyB8KNYLZrlxECA": {
@@ -234,6 +239,11 @@
     },
     "UC_vj11sQQNK0nKsd3ck7k8w": {
       "name": "Watch Realist",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCXPXfAAo-yV6Y-0PZecwBLw": {
+      "name": "Nico Leonard",
       "accepted": 1,
       "rostered": false
     }
@@ -298,12 +308,17 @@
       "name": "SoftsWeb",
       "accepted": 1,
       "rostered": false
+    },
+    "UCP2gdh7HfjgCoi8lO50dA5w": {
+      "name": "Fortune Magazine",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "science-aha": {
     "UC6107grRI4m0o2-emgoDnAA": {
       "name": "SmarterEveryDay",
-      "accepted": 2,
+      "accepted": 3,
       "rostered": false
     },
     "UCoxcjq-8xIDTYp3uz647V5A": {
@@ -350,7 +365,7 @@
     },
     "UCrvchO1h6lWZAuGaa1LqX9Q": {
       "name": "MoreMozi",
-      "accepted": 6,
+      "accepted": 7,
       "rostered": false
     },
     "UChFahjDeMBV67DSXiF5pwBA": {
@@ -392,7 +407,7 @@
     },
     "UC3DkFux8Iv-aYnTRWzwaiBA": {
       "name": "Peter McKinnon",
-      "accepted": 5,
+      "accepted": 6,
       "rostered": false
     },
     "UCLE9WBR_kzt7IdFYVx5TGnA": {
@@ -489,6 +504,11 @@
     },
     "UCUUNkL6Wke6i0P6funa7wdQ": {
       "name": "AppleInsider",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCji3hiBgpU1FfC35sTMltzw": {
+      "name": "Tayllor Lloyd",
       "accepted": 1,
       "rostered": false
     }
