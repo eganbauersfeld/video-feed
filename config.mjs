@@ -66,7 +66,17 @@ export default {
     learnedQueriesPerThread: 20, // Claude suggests new searches daily; keep this many per thread
   },
 
-  roster: { acceptedPicksToJoin: 3 },
+  // Being shown isn't the same as being watched, so channels no longer join rosters automatically.
+  roster: { acceptedPicksToJoin: 3, autoJoin: false },
+
+  // Rotation so the same channels don't show up every day.
+  rotation: {
+    cooldownDays: 4, // a channel can't come back within 4 days of being shown
+    windowDays: 14,
+    maxPerWindow: 3, // at most 3 showings per channel in 14 days
+    fatiguePenalty: 1.5, // points off per showing in the last 14 days
+    noveltyBonus: 1, // points for a channel not shown in the last 30 days
+  },
 
   nudges: { noRepeatDays: 30 },
 };

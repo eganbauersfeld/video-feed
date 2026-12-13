@@ -8,6 +8,7 @@ export async function finish({ ctx, result, cfg, log, markJudged = true }) {
   const judged = await readJson("cache/judged.json", {});
   const rosters = await readJson("rosters.json", {});
   const queries = await readJson("queries.json", {});
+  const channelLog = await readJson("channel-log.json", {});
 
   // Join picks with metadata; rank = position within its own thread.
   const rows = [];
@@ -44,6 +45,12 @@ export async function finish({ ctx, result, cfg, log, markJudged = true }) {
   };
 
   for (const r of rows) seen[r.videoId] = ctx.today;
+  // Rotation log: when each channel was shown, kept for 30 days.
+  for (const r of rows) (channelLog[r.channelId] ??= []).push(ctx.today);
+  for (const [id, ds] of Object.entries(channelLog)) {
+    channelLog[id] = [...new Set(ds)].filter((d) => Date.parse(ctx.today) - Date.parse(d) <= 30 * 86400e3);
+    if (!channelLog[id].length) delete channelLog[id];
+  }
   // AI judges are not re-asked about a rejected video for 30 days. The rules judge is free, so it re-checks daily.
   if (markJudged) for (const list of Object.values(ctx.candidates)) for (const c of list) judged[c.videoId] = ctx.today;
   for (const [id, d] of Object.entries(judged)) if (Date.parse(ctx.today) - Date.parse(d) > 45 * 86400e3) delete judged[id];
@@ -53,7 +60,7 @@ export async function finish({ ctx, result, cfg, log, markJudged = true }) {
     const entry = (t[r.channelId] ??= { name: r.channel, accepted: 0, rostered: false });
     entry.accepted++;
     const isSeed = (ctx.seedIds[r.threadId] || []).includes(r.channelId);
-    if (!isSeed && entry.accepted >= cfg.roster.acceptedPicksToJoin && !entry.rostered) {
+    if (cfg.roster.autoJoin && !isSeed && entry.accepted >= cfg.roster.acceptedPicksToJoin && !entry.rostered) {
       entry.rostered = true;
       log(`Roster: ${r.channel} joined ${r.threadId}`);
     }
@@ -72,6 +79,7 @@ export async function finish({ ctx, result, cfg, log, markJudged = true }) {
   await writeJson("seen.json", seen, { compact: true });
   await writeJson("cache/judged.json", judged, { compact: true });
   await writeJson("rosters.json", rosters);
+  await writeJson("channel-log.json", channelLog);
   await writeJson("queries.json", queries);
   const mins = Math.round(rows.reduce((n, r) => n + r.seconds, 0) / 60);
   log(`Feed for ${ctx.today}: ${rows.length} picks (${mins} min) for a ${ctx.budgetMinutes}-min ${ctx.dayType} day`);

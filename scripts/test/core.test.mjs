@@ -194,3 +194,13 @@ test("rules judge: topic, blocks, trust, seedOnly, one per channel", () => {
   assert.ok(["onTopic", "sameChannel"].includes(picks.a[0].videoId));
   assert.deepEqual(picks.b.map((p) => p.videoId), ["seedHit"]);
 });
+
+import { channelFatigue } from "../lib/rules-judge.mjs";
+test("rotation: cooldown, window cap and fatigue count", () => {
+  const log = { A: ["2026-12-10"], B: ["2026-12-01", "2026-12-04"], C: ["2026-11-25", "2026-11-28", "2026-12-02"] };
+  const rot = { cooldownDays: 4, windowDays: 14, maxPerWindow: 3 };
+  assert.equal(channelFatigue(log, "A", "2026-12-12", rot).blocked, true);
+  assert.deepEqual(channelFatigue(log, "B", "2026-12-12", rot), { blocked: false, recent: 2 });
+  assert.equal(channelFatigue(log, "C", "2026-12-12", rot).blocked, false);
+  assert.deepEqual(channelFatigue(log, "Z", "2026-12-12", rot), { blocked: false, recent: 0 });
+});

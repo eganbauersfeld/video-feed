@@ -32,7 +32,25 @@ function whyLine(c, { trust, ratio, kw, thread }) {
   return ratio >= 1.5 ? `${kw ? `About ${kw}; ` : ""}doing ${x} this channel's usual` : `${kw ? `About ${kw}, ` : ""}from ${c.channel}`;
 }
 
-export function judgeWithRules({ threads, candidates, rules, seedIds, rosters, today }) {
+// Share of letters outside the Latin alphabet: titles mostly in another script are skipped.
+const foreignShare = (t) => {
+  const letters = t.match(/\p{L}/gu) || [];
+  if (!letters.length) return 0;
+  return letters.filter((ch) => !/\p{Script=Latin}/u.test(ch)).length / letters.length;
+};
+const DAY = 86400e3;
+
+// Rotation: how often a channel has been shown recently. channelLog = { channelId: ["YYYY-MM-DD", ...] }.
+export function channelFatigue(channelLog, channelId, today, rot = {}) {
+  const dates = (channelLog?.[channelId] || []).map((d) => (Date.parse(today) - Date.parse(d)) / DAY).filter((n) => n >= 0);
+  const cooldown = rot.cooldownDays ?? 4;
+  const window = rot.windowDays ?? 14;
+  if (dates.some((n) => n < cooldown)) return { blocked: true, recent: dates.filter((n) => n < window).length };
+  const recent = dates.filter((n) => n < window).length;
+  return { blocked: recent >= (rot.maxPerWindow ?? 3), recent };
+}
+
+export function judgeWithRules({ threads, candidates, rules, seedIds, rosters, today, channelLog = {}, rotation = {} }) {
   const year = +today.slice(0, 4);
   const globalBlock = compile(rules.globalBlock);
   const bait = compile(rules.clickbait);
@@ -56,6 +74,9 @@ export function judgeWithRules({ threads, candidates, rules, seedIds, rosters, t
         const old = [...c.title.matchAll(/\b(20\d\d)\b/g)].some(([, y]) => +y <= year - 2);
         if (old) continue;
       }
+      if (foreignShare(c.title) > 0.3) continue;
+      const fat = channelFatigue(channelLog, c.channelId, today, rotation);
+      if (fat.blocked) continue;
       const trust = seeds.has(c.channelId) ? "seed" : roster.has(c.channelId) ? "roster" : "unknown";
       if (r.seedOnly && trust !== "seed") continue;
       if (r.minRatio && c.ratio < r.minRatio) continue;
@@ -72,6 +93,9 @@ export function judgeWithRules({ threads, candidates, rules, seedIds, rosters, t
       score += Math.min(3, titleHits.length * 1.5) + Math.min(1, descHits.length * 0.25);
       score -= clickbaitPenalty(c.title, bait);
       if (c.seconds <= 25 * 60) score += 0.5;
+      // Rotation: every recent showing costs points, and a channel not shown in 30 days gets a small novelty bump.
+      score -= (rotation.fatiguePenalty ?? 1.5) * fat.recent;
+      if (!(channelLog?.[c.channelId] || []).length) score += rotation.noveltyBonus ?? 1;
       if (score < threshold) continue;
 
       scored.push({

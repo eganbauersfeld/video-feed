@@ -101,7 +101,7 @@ if (mode === "offline") {
 } else {
   let result;
   if (mode === "rules") {
-    result = judgeWithRules({ threads, candidates, rules, seedIds, rosters: state.rosters, today });
+    result = judgeWithRules({ threads, candidates, rules, seedIds, rosters: state.rosters, today, channelLog: await readJson("channel-log.json", {}), rotation: cfg.rotation });
   } else if (mode === "stub") {
     // Test-only: no Claude, just the top ratios. Never use for the real feed.
     result = { picks: {}, newSearches: {}, nudgeLines: null };
