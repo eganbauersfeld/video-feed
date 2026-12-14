@@ -49,6 +49,11 @@
       "name": "HomeInspire",
       "accepted": 1,
       "rostered": false
+    },
+    "UC0k238zFx-Z8xFH0sxCrPJg": {
+      "name": "Architectural Digest",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "design-ideas": {
@@ -74,6 +79,11 @@
     },
     "UCYAm24PkejQR2xMgJgn7xwg": {
       "name": "Stewart Hicks",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCBKhdILeDie8iLkap216g7g": {
+      "name": "In Depth Tech Reviews",
       "accepted": 1,
       "rostered": false
     }
@@ -123,6 +133,11 @@
       "name": "Lukas Margerie",
       "accepted": 1,
       "rostered": false
+    },
+    "UCa8MNaxyYOo7Z--L6STLWLw": {
+      "name": "Brooke Wright - AI Strategist + Educator",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
@@ -165,6 +180,11 @@
       "name": "Bgo",
       "accepted": 1,
       "rostered": false
+    },
+    "UCH0fYAmg-lg8BauZAthSMrg": {
+      "name": "Mido Explained",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "wild-projects": {
@@ -192,6 +212,11 @@
       "name": "Polissya Bushcraft ENG",
       "accepted": 1,
       "rostered": false
+    },
+    "UCDF2Zguq0gO2s5t5H9fA05Q": {
+      "name": "TV MACHINERY",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "sports-stories": {
@@ -213,6 +238,11 @@
     "UCHjGbydKcvMmgqQLYlanAtA": {
       "name": "IntoTheFormula",
       "accepted": 4,
+      "rostered": false
+    },
+    "UClClejjYjZyO38piuXhAFZw": {
+      "name": "Jef",
+      "accepted": 1,
       "rostered": false
     }
   },
@@ -244,6 +274,11 @@
     },
     "UCXPXfAAo-yV6Y-0PZecwBLw": {
       "name": "Nico Leonard",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCjTbugpHicMGuQL_TXkOF-Q": {
+      "name": "Luxury Secret",
       "accepted": 1,
       "rostered": false
     }
@@ -377,6 +412,11 @@
       "name": "Business Insider",
       "accepted": 1,
       "rostered": false
+    },
+    "UCYbOLE3Da8TrxkjPN9w84ZA": {
+      "name": "Pakistan&Counting",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "story-and-craft-of-film": {
@@ -432,6 +472,11 @@
     },
     "UCg-G_F6NwzpjCo-XYXEY7Xg": {
       "name": "Snap Entertainment Venture",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCiDJtJKMICpb9B1qf7qjEOA": {
+      "name": "Adam Savage’s Tested",
       "accepted": 1,
       "rostered": false
     }
@@ -511,12 +556,22 @@
       "name": "Tayllor Lloyd",
       "accepted": 1,
       "rostered": false
+    },
+    "UCvpfclapgcuJo0M_x65pfRw": {
+      "name": "Beebom",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "big-creators-standouts": {
     "UC_gSotrFVZ_PiAxo3fTQVuQ": {
       "name": "Magnus Midtbø",
       "accepted": 2,
+      "rostered": false
+    },
+    "UCX6OQ3DkcsbYNE6H8uQQuVA": {
+      "name": "MrBeast",
+      "accepted": 1,
       "rostered": false
     }
   }

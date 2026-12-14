@@ -67,6 +67,10 @@
     {
       "id": "trumpet-new-song",
       "date": "2026-12-12"
+    },
+    {
+      "id": "build-unity",
+      "date": "2026-12-13"
     }
   ],
   "cycle": [
@@ -86,6 +90,7 @@
     "sew",
     "munich-plan",
     "ping-pong-real",
-    "trumpet-new-song"
+    "trumpet-new-song",
+    "build-unity"
   ]
 }
