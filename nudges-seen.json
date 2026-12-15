@@ -71,6 +71,10 @@
     {
       "id": "build-unity",
       "date": "2026-12-13"
+    },
+    {
+      "id": "music-dig",
+      "date": "2026-12-15"
     }
   ],
   "cycle": [
@@ -91,6 +95,7 @@
     "munich-plan",
     "ping-pong-real",
     "trumpet-new-song",
-    "build-unity"
+    "build-unity",
+    "music-dig"
   ]
 }
