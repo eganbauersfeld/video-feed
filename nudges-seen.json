@@ -75,6 +75,10 @@
     {
       "id": "music-dig",
       "date": "2026-12-15"
+    },
+    {
+      "id": "sanitas",
+      "date": "2026-12-15"
     }
   ],
   "cycle": [
@@ -96,6 +100,7 @@
     "ping-pong-real",
     "trumpet-new-song",
     "build-unity",
-    "music-dig"
+    "music-dig",
+    "sanitas"
   ]
 }

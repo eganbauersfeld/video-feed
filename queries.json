@@ -5,9 +5,9 @@
       "designing a product from scratch|relevance": "2026-12-15",
       "industrial design process prototype|relevance": "2026-12-15",
       "making handmade leather shoes|relevance": "2026-12-15",
-      "designing a product from scratch|viewCount": "2026-12-09",
-      "industrial design process prototype|viewCount": "2026-12-09",
-      "making handmade leather shoes|viewCount": "2026-12-09",
+      "designing a product from scratch|viewCount": "2026-12-15",
+      "industrial design process prototype|viewCount": "2026-12-15",
+      "making handmade leather shoes|viewCount": "2026-12-15",
       "woodworking build beautiful table|relevance": "2026-12-10",
       "small apartment design tour architect|relevance": "2026-12-10",
       "making a chair start to finish|relevance": "2026-12-10",
@@ -28,9 +28,9 @@
       "industrial designer sketching process|relevance": "2026-12-15",
       "why this object is designed this way|relevance": "2026-12-15",
       "the design of everyday things explained|relevance": "2026-12-15",
-      "industrial designer sketching process|viewCount": "2026-12-09",
-      "why this object is designed this way|viewCount": "2026-12-09",
-      "the design of everyday things explained|viewCount": "2026-12-09",
+      "industrial designer sketching process|viewCount": "2026-12-15",
+      "why this object is designed this way|viewCount": "2026-12-15",
+      "the design of everyday things explained|viewCount": "2026-12-15",
       "architect explains why this building works|relevance": "2026-12-10",
       "history of a typeface|relevance": "2026-12-10",
       "why good design is invisible|relevance": "2026-12-10",
@@ -56,11 +56,11 @@
       "how this company actually makes money|viewCount": "2026-12-15",
       "the strategy behind|relevance": "2026-12-13",
       "how this company dominates its market|relevance": "2026-12-15",
-      "the economics of|relevance": "2026-12-10",
+      "the economics of|relevance": "2026-12-15",
       "the strategy behind|viewCount": "2026-12-15",
-      "how this company dominates its market|viewCount": "2026-12-09",
+      "how this company dominates its market|viewCount": "2026-12-15",
       "the economics of|viewCount": "2026-12-11",
-      "why this brand collapsed|relevance": "2026-12-10",
+      "why this brand collapsed|relevance": "2026-12-15",
       "supply chain explained|relevance": "2026-12-10",
       "why this brand collapsed|viewCount": "2026-12-12",
       "supply chain explained|viewCount": "2026-12-13"
@@ -77,11 +77,11 @@
       "claude code tips from real projects|viewCount": "2026-12-15",
       "anthropic claude tutorial|relevance": "2026-12-13",
       "claude code agents workflow|relevance": "2026-12-15",
-      "building a full app with claude|relevance": "2026-12-10",
+      "building a full app with claude|relevance": "2026-12-15",
       "anthropic claude tutorial|viewCount": "2026-12-15",
-      "claude code agents workflow|viewCount": "2026-12-09",
+      "claude code agents workflow|viewCount": "2026-12-15",
       "building a full app with claude|viewCount": "2026-12-11",
-      "advanced claude code techniques|relevance": "2026-12-10",
+      "advanced claude code techniques|relevance": "2026-12-15",
       "mcp server tutorial claude|relevance": "2026-12-10",
       "advanced claude code techniques|viewCount": "2026-12-12",
       "mcp server tutorial claude|viewCount": "2026-12-13"
@@ -93,9 +93,9 @@
       "I built a machine that|relevance": "2026-12-15",
       "mechanical design prototype test|relevance": "2026-12-15",
       "3d printed engine build|relevance": "2026-12-15",
-      "I built a machine that|viewCount": "2026-12-09",
-      "mechanical design prototype test|viewCount": "2026-12-09",
-      "3d printed engine build|viewCount": "2026-12-09",
+      "I built a machine that|viewCount": "2026-12-15",
+      "mechanical design prototype test|viewCount": "2026-12-15",
+      "3d printed engine build|viewCount": "2026-12-15",
       "homemade robot build test|relevance": "2026-12-10",
       "I engineered a|relevance": "2026-12-10",
       "I made a machine that|relevance": "2026-12-10",
@@ -115,9 +115,9 @@
     "lastUsed": {
       "counterintuitive physics experiment|relevance": "2026-12-12",
       "why does this happen physics explained|relevance": "2026-12-15",
-      "math puzzle with surprising answer|relevance": "2026-12-11",
+      "math puzzle with surprising answer|relevance": "2026-12-15",
       "counterintuitive physics experiment|viewCount": "2026-12-13",
-      "why does this happen physics explained|viewCount": "2026-12-10",
+      "why does this happen physics explained|viewCount": "2026-12-15",
       "math puzzle with surprising answer|viewCount": "2026-12-11",
       "slow motion science explained|relevance": "2026-12-12",
       "the paradox that confused mathematicians|relevance": "2026-12-13",
@@ -125,7 +125,7 @@
       "slow motion science explained|viewCount": "2026-12-12",
       "the paradox that confused mathematicians|viewCount": "2026-12-15",
       "physics demo that looks impossible|viewCount": "2026-12-15",
-      "why this experiment works|relevance": "2026-12-10",
+      "why this experiment works|relevance": "2026-12-15",
       "why this experiment works|viewCount": "2026-12-11"
     }
   },
@@ -134,9 +134,9 @@
     "lastUsed": {
       "building a cabin alone in the woods|relevance": "2026-12-12",
       "fixing an old snowmobile alaska|relevance": "2026-12-15",
-      "camping in a strange place|relevance": "2026-12-11",
+      "camping in a strange place|relevance": "2026-12-15",
       "building a cabin alone in the woods|viewCount": "2026-12-13",
-      "fixing an old snowmobile alaska|viewCount": "2026-12-10",
+      "fixing an old snowmobile alaska|viewCount": "2026-12-15",
       "camping in a strange place|viewCount": "2026-12-11",
       "off grid project vlog|relevance": "2026-12-12",
       "building an off grid cabin alone|relevance": "2026-12-13",
@@ -144,7 +144,7 @@
       "off grid project vlog|viewCount": "2026-12-12",
       "building an off grid cabin alone|viewCount": "2026-12-15",
       "restoring an abandoned truck in the woods|viewCount": "2026-12-15",
-      "winter camping in a homemade shelter|relevance": "2026-12-10",
+      "winter camping in a homemade shelter|relevance": "2026-12-15",
       "winter camping in a homemade shelter|viewCount": "2026-12-11"
     }
   },
@@ -153,9 +153,9 @@
     "lastUsed": {
       "how we shot this scene behind the scenes|relevance": "2026-12-12",
       "cinematography breakdown|relevance": "2026-12-15",
-      "making of a short film|relevance": "2026-12-11",
+      "making of a short film|relevance": "2026-12-15",
       "how we shot this scene behind the scenes|viewCount": "2026-12-13",
-      "cinematography breakdown|viewCount": "2026-12-10",
+      "cinematography breakdown|viewCount": "2026-12-15",
       "making of a short film|viewCount": "2026-12-11",
       "filmmaker vlog story|relevance": "2026-12-12",
       "how this one take shot was filmed|relevance": "2026-12-13",
@@ -163,7 +163,7 @@
       "filmmaker vlog story|viewCount": "2026-12-12",
       "how this one take shot was filmed|viewCount": "2026-12-15",
       "editing breakdown of a short film|viewCount": "2026-12-15",
-      "filmmaker tells a story in one day|relevance": "2026-12-10",
+      "filmmaker tells a story in one day|relevance": "2026-12-15",
       "filmmaker tells a story in one day|viewCount": "2026-12-11"
     }
   },
@@ -172,9 +172,9 @@
     "lastUsed": {
       "small business revenue breakdown owner|relevance": "2026-12-12",
       "how much does a restaurant make|relevance": "2026-12-15",
-      "I tried to save a failing business|relevance": "2026-12-11",
+      "I tried to save a failing business|relevance": "2026-12-15",
       "small business revenue breakdown owner|viewCount": "2026-12-13",
-      "how much does a restaurant make|viewCount": "2026-12-10",
+      "how much does a restaurant make|viewCount": "2026-12-15",
       "I tried to save a failing business|viewCount": "2026-12-11",
       "trades business profit margins|relevance": "2026-12-12",
       "how much money does a coffee shop make|relevance": "2026-12-13",
@@ -182,7 +182,7 @@
       "trades business profit margins|viewCount": "2026-12-12",
       "how much money does a coffee shop make|viewCount": "2026-12-15",
       "running a small bakery real numbers|viewCount": "2026-12-15",
-      "food truck owner revenue breakdown|relevance": "2026-12-10",
+      "food truck owner revenue breakdown|relevance": "2026-12-15",
       "food truck owner revenue breakdown|viewCount": "2026-12-11"
     }
   },
@@ -191,9 +191,9 @@
     "lastUsed": {
       "the untold story of athlete|relevance": "2026-12-12",
       "F1 rivalry explained|relevance": "2026-12-15",
-      "table tennis pro story|relevance": "2026-12-11",
+      "table tennis pro story|relevance": "2026-12-15",
       "the untold story of athlete|viewCount": "2026-12-13",
-      "F1 rivalry explained|viewCount": "2026-12-10",
+      "F1 rivalry explained|viewCount": "2026-12-15",
       "table tennis pro story|viewCount": "2026-12-11",
       "how this team built a dynasty|relevance": "2026-12-12",
       "the story behind F1's greatest rivalry|relevance": "2026-12-13",
@@ -201,7 +201,7 @@
       "how this team built a dynasty|viewCount": "2026-12-12",
       "the story behind F1's greatest rivalry|viewCount": "2026-12-15",
       "untold story of an NBA legend|viewCount": "2026-12-15",
-      "how table tennis pros train|relevance": "2026-12-10",
+      "how table tennis pros train|relevance": "2026-12-15",
       "how table tennis pros train|viewCount": "2026-12-11"
     }
   },
@@ -210,9 +210,9 @@
     "lastUsed": {
       "flipping a rolex profit|relevance": "2026-12-12",
       "watch dealer negotiation|relevance": "2026-12-15",
-      "is this watch fake dealer|relevance": "2026-12-11",
+      "is this watch fake dealer|relevance": "2026-12-15",
       "flipping a rolex profit|viewCount": "2026-12-13",
-      "watch dealer negotiation|viewCount": "2026-12-10",
+      "watch dealer negotiation|viewCount": "2026-12-15",
       "is this watch fake dealer|viewCount": "2026-12-11",
       "history of watch brand|relevance": "2026-12-12",
       "watch dealer buying a rolex|relevance": "2026-12-13",
@@ -220,7 +220,7 @@
       "history of watch brand|viewCount": "2026-12-12",
       "watch dealer buying a rolex|viewCount": "2026-12-15",
       "is this rolex real or fake|viewCount": "2026-12-15",
-      "how this watch brand started|relevance": "2026-12-10",
+      "how this watch brand started|relevance": "2026-12-15",
       "how this watch brand started|viewCount": "2026-12-11"
     }
   },
@@ -235,11 +235,11 @@
       "why this product failed|viewCount": "2026-12-15",
       "laptop review design|relevance": "2026-12-13",
       "how this company changed tech|relevance": "2026-12-15",
-      "long term review this year|relevance": "2026-12-10",
+      "long term review this year|relevance": "2026-12-15",
       "laptop review design|viewCount": "2026-12-15",
-      "how this company changed tech|viewCount": "2026-12-09",
+      "how this company changed tech|viewCount": "2026-12-15",
       "long term review this year|viewCount": "2026-12-11",
-      "why this laptop matters|relevance": "2026-12-10",
+      "why this laptop matters|relevance": "2026-12-15",
       "the best designed phone right now|relevance": "2026-12-10",
       "why this laptop matters|viewCount": "2026-12-12",
       "the best designed phone right now|viewCount": "2026-12-13"
@@ -251,9 +251,9 @@
       "MrBeast new video|relevance": "2026-12-15",
       "Jesse James West|relevance": "2026-12-15",
       "Magnus Midtbø|relevance": "2026-12-15",
-      "MrBeast new video|viewCount": "2026-12-13",
-      "Jesse James West|viewCount": "2026-12-13",
-      "Magnus Midtbø|viewCount": "2026-12-13"
+      "MrBeast new video|viewCount": "2026-12-15",
+      "Jesse James West|viewCount": "2026-12-15",
+      "Magnus Midtbø|viewCount": "2026-12-15"
     }
   }
 }
