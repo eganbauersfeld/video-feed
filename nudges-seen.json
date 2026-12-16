@@ -79,6 +79,10 @@
     {
       "id": "sanitas",
       "date": "2026-12-15"
+    },
+    {
+      "id": "outdoor-boulder",
+      "date": "2026-12-16"
     }
   ],
   "cycle": [
@@ -101,6 +105,7 @@
     "trumpet-new-song",
     "build-unity",
     "music-dig",
-    "sanitas"
+    "sanitas",
+    "outdoor-boulder"
   ]
 }
