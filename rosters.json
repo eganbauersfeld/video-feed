@@ -69,7 +69,7 @@
     },
     "UC6n8I1UDTKP1IWjQMg6_TwA": {
       "name": "The B1M",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     },
     "UCQdI1zYa-0MvrGpCPNYj2CA": {
@@ -173,6 +173,11 @@
       "name": "Duncan Rogoff | Learn Claude Code",
       "accepted": 1,
       "rostered": false
+    },
+    "UCa9FBCj_ZcKU6OBtLsQJXpg": {
+      "name": "NextWork",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
@@ -235,6 +240,11 @@
       "name": "Jameel Hye - Supply Chain Career Coach",
       "accepted": 1,
       "rostered": false
+    },
+    "UClaweodGQ2c_In5YvfQZ0KQ": {
+      "name": "Nihar Explains | Telugu",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "wild-projects": {
@@ -282,6 +292,11 @@
       "name": "Helen Outdoors",
       "accepted": 1,
       "rostered": false
+    },
+    "UCmjsZKJWfl4nl8AYMdI41cg": {
+      "name": "Two Rebels Off Grid",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "sports-stories": {
@@ -319,6 +334,11 @@
       "name": "ANIKI",
       "accepted": 1,
       "rostered": false
+    },
+    "UC9-OpMMVoNP5o10_Iyq7Ndw": {
+      "name": "Bleacher Report",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "watch-dealing": {
@@ -349,7 +369,7 @@
     },
     "UCXPXfAAo-yV6Y-0PZecwBLw": {
       "name": "Nico Leonard",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     },
     "UCjTbugpHicMGuQL_TXkOF-Q": {
@@ -453,12 +473,17 @@
       "name": "Genius DIY365",
       "accepted": 1,
       "rostered": false
+    },
+    "UCjcwtIMmZE7zXfqcVXIRlVQ": {
+      "name": "The TKT Works",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "science-aha": {
     "UC6107grRI4m0o2-emgoDnAA": {
       "name": "SmarterEveryDay",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     },
     "UCoxcjq-8xIDTYp3uz647V5A": {
@@ -520,7 +545,7 @@
     },
     "UCcyq283he07B7_KUX07mmtA": {
       "name": "Business Insider",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     },
     "UCYbOLE3Da8TrxkjPN9w84ZA": {
@@ -612,6 +637,11 @@
     },
     "UCw5pz454WQAquZfXI4mbXFw": {
       "name": "Sahas creation ",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCWV9B7SsnzZV8FkThkUT2vA": {
+      "name": "Christopher Balladarez",
       "accepted": 1,
       "rostered": false
     }
@@ -706,6 +736,11 @@
       "name": "9to5Mac",
       "accepted": 1,
       "rostered": false
+    },
+    "UCHl-rbHJsAyqL2oRXtFV_8w": {
+      "name": "Amar Drayan",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "big-creators-standouts": {
@@ -716,7 +751,7 @@
     },
     "UCX6OQ3DkcsbYNE6H8uQQuVA": {
       "name": "MrBeast",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     }
   }

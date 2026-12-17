@@ -83,6 +83,10 @@
     {
       "id": "outdoor-boulder",
       "date": "2026-12-16"
+    },
+    {
+      "id": "chautauqua",
+      "date": "2026-12-17"
     }
   ],
   "cycle": [
@@ -106,6 +110,7 @@
     "build-unity",
     "music-dig",
     "sanitas",
-    "outdoor-boulder"
+    "outdoor-boulder",
+    "chautauqua"
   ]
 }
