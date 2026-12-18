@@ -59,6 +59,11 @@
       "name": "Database Star",
       "accepted": 1,
       "rostered": false
+    },
+    "UCrlpoCey7fE6HKyOv59jTKA": {
+      "name": "Davidignaz",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "design-ideas": {
@@ -74,7 +79,7 @@
     },
     "UCQdI1zYa-0MvrGpCPNYj2CA": {
       "name": "Urban Planner Explained",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     },
     "UCSb-xYOELhIqVr2n9s-b_4w": {
@@ -178,6 +183,11 @@
       "name": "NextWork",
       "accepted": 1,
       "rostered": false
+    },
+    "UCJQJAI7IjbLcpsjWdSzYz0Q": {
+      "name": "Thu Vu",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
@@ -245,6 +255,11 @@
       "name": "Nihar Explains | Telugu",
       "accepted": 1,
       "rostered": false
+    },
+    "UCytiKJcsuKFARvAeUABvRBA": {
+      "name": "HinExp",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "wild-projects": {
@@ -297,12 +312,17 @@
       "name": "Two Rebels Off Grid",
       "accepted": 1,
       "rostered": false
+    },
+    "UC9oYA9Hy2dZwqIhL_CMd_kA": {
+      "name": "MAX BUSHCRAFT",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "sports-stories": {
     "UCa1Xt9AmA9K7aqg4hgXV_3A": {
       "name": "TheSystematicPlayer",
-      "accepted": 6,
+      "accepted": 7,
       "rostered": false
     },
     "UCAQT5PJUvzCz-OXSiRcF1iQ": {
@@ -389,6 +409,11 @@
     },
     "UCKo-we_E3l1rLx5VYXtEqbg": {
       "name": "THEMOWERMEDIC1",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCY8HmYo9-Qopc7lHeC-0Qlg": {
+      "name": "Wristlock Watches",
       "accepted": 1,
       "rostered": false
     }
@@ -478,6 +503,11 @@
       "name": "The TKT Works",
       "accepted": 1,
       "rostered": false
+    },
+    "UCjF5e5eQPCToV0UYB0P0dMg": {
+      "name": "Made by Madman",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "science-aha": {
@@ -513,6 +543,11 @@
     },
     "UCjLjFio25uAeMP8RRI5qRcg": {
       "name": "The Phantom of the Math",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCftwRNsjfRo08xYE31tkiyw": {
+      "name": "WIRED",
       "accepted": 1,
       "rostered": false
     }
@@ -644,6 +679,11 @@
       "name": "Christopher Balladarez",
       "accepted": 1,
       "rostered": false
+    },
+    "UCSnTko7TBHGlGlA7yvzQVpA": {
+      "name": "Chase Daniel",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "tech-reviews": {
@@ -739,6 +779,11 @@
     },
     "UCHl-rbHJsAyqL2oRXtFV_8w": {
       "name": "Amar Drayan",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCFr-KgL2bN6sF-4jWkoG_WQ": {
+      "name": "Vaylen Tech Studios",
       "accepted": 1,
       "rostered": false
     }

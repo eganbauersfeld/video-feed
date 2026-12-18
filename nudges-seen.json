@@ -87,6 +87,10 @@
     {
       "id": "chautauqua",
       "date": "2026-12-17"
+    },
+    {
+      "id": "photo-walk",
+      "date": "2026-12-18"
     }
   ],
   "cycle": [
@@ -111,6 +115,7 @@
     "music-dig",
     "sanitas",
     "outdoor-boulder",
-    "chautauqua"
+    "chautauqua",
+    "photo-walk"
   ]
 }
