@@ -69,7 +69,7 @@
   "design-ideas": {
     "UCFzr6ae9Uv-a_tCmHmkw49g": {
       "name": "Eric Strebel",
-      "accepted": 8,
+      "accepted": 9,
       "rostered": false
     },
     "UC6n8I1UDTKP1IWjQMg6_TwA": {
@@ -188,6 +188,11 @@
       "name": "Thu Vu",
       "accepted": 1,
       "rostered": false
+    },
+    "UCXNK0IHTX0BoktdtKjqIWoA": {
+      "name": "Artlist",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
@@ -260,6 +265,11 @@
       "name": "HinExp",
       "accepted": 1,
       "rostered": false
+    },
+    "UCq5UqvM2Pob3wNX2tJUx7Kg": {
+      "name": "FedEx",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "wild-projects": {
@@ -317,6 +327,11 @@
       "name": "MAX BUSHCRAFT",
       "accepted": 1,
       "rostered": false
+    },
+    "UCulNoCax-WC3wyipqhn6LBg": {
+      "name": "Rustic Roots Build",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "sports-stories": {
@@ -327,7 +342,7 @@
     },
     "UCAQT5PJUvzCz-OXSiRcF1iQ": {
       "name": "More Than Athletes",
-      "accepted": 5,
+      "accepted": 6,
       "rostered": false
     },
     "UC0_J0Z6TpyB8KNYLZrlxECA": {
@@ -414,6 +429,11 @@
     },
     "UCY8HmYo9-Qopc7lHeC-0Qlg": {
       "name": "Wristlock Watches",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCw9nAWsTfosuUeWYNDUmVdg": {
+      "name": "Britt Pearce",
       "accepted": 1,
       "rostered": false
     }
@@ -518,7 +538,7 @@
     },
     "UCoxcjq-8xIDTYp3uz647V5A": {
       "name": "Numberphile",
-      "accepted": 8,
+      "accepted": 9,
       "rostered": false
     },
     "UCShHFwKyhcDo3g7hr4f1R8A": {
@@ -595,6 +615,11 @@
     },
     "UC-JHxwWL4-WoqyQIYsBvTbA": {
       "name": "Davie Fogarty",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCgWzUjKQukhhAHwVv3dqGgQ": {
+      "name": "Zaza in China",
       "accepted": 1,
       "rostered": false
     }
@@ -786,12 +811,17 @@
       "name": "Vaylen Tech Studios",
       "accepted": 1,
       "rostered": false
+    },
+    "UCMiJRAwDNSNzuYeN2uWa0pA": {
+      "name": "Mrwhosetheboss",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "big-creators-standouts": {
     "UC_gSotrFVZ_PiAxo3fTQVuQ": {
       "name": "Magnus Midtbø",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     },
     "UCX6OQ3DkcsbYNE6H8uQQuVA": {

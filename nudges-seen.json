@@ -91,6 +91,10 @@
     {
       "id": "photo-walk",
       "date": "2026-12-18"
+    },
+    {
+      "id": "run",
+      "date": "2026-12-19"
     }
   ],
   "cycle": [
@@ -116,6 +120,7 @@
     "sanitas",
     "outdoor-boulder",
     "chautauqua",
-    "photo-walk"
+    "photo-walk",
+    "run"
   ]
 }
