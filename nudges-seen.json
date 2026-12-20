@@ -95,6 +95,10 @@
     {
       "id": "run",
       "date": "2026-12-19"
+    },
+    {
+      "id": "sunrise",
+      "date": "2026-12-20"
     }
   ],
   "cycle": [
@@ -121,6 +125,7 @@
     "outdoor-boulder",
     "chautauqua",
     "photo-walk",
-    "run"
+    "run",
+    "sunrise"
   ]
 }

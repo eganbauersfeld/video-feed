@@ -89,7 +89,7 @@
     },
     "UCYAm24PkejQR2xMgJgn7xwg": {
       "name": "Stewart Hicks",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     },
     "UCBKhdILeDie8iLkap216g7g": {
@@ -193,6 +193,11 @@
       "name": "Artlist",
       "accepted": 1,
       "rostered": false
+    },
+    "UC0yHbz4OxdQFwmVX2BBQqLg": {
+      "name": "AI Master",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
@@ -270,6 +275,11 @@
       "name": "FedEx",
       "accepted": 1,
       "rostered": false
+    },
+    "UCMdAkUOInD8GSuuacxWd-ag": {
+      "name": "Harsha Bhogle",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "wild-projects": {
@@ -285,7 +295,7 @@
     },
     "UCuFptQhYGG584OSbY1-gIyQ": {
       "name": "Beyond Survival",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     },
     "UCIMXKin1fXXCeq2UJePJEog": {
@@ -374,12 +384,17 @@
       "name": "Bleacher Report",
       "accepted": 1,
       "rostered": false
+    },
+    "UCIVcNeIMGmiK03J1VNlcdqg": {
+      "name": "Craig Bryant - The Table Tennis Service Guy",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "watch-dealing": {
     "UCv2sL-VAAMN8piWatCR_SdA": {
       "name": "Mr. Watchman",
-      "accepted": 12,
+      "accepted": 13,
       "rostered": false
     },
     "UCe1kfRRCvtELtPQW82y7HZg": {
@@ -528,6 +543,11 @@
       "name": "Made by Madman",
       "accepted": 1,
       "rostered": false
+    },
+    "UCUP07eevDGoVEmi9IuThtaQ": {
+      "name": "snappiness",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "science-aha": {
@@ -548,7 +568,7 @@
     },
     "UCYO_jab_esuFRV4b17AJtAw": {
       "name": "3Blue1Brown",
-      "accepted": 1,
+      "accepted": 2,
       "rostered": false
     },
     "UC415bOPUcGSamy543abLmRA": {
@@ -709,6 +729,11 @@
       "name": "Chase Daniel",
       "accepted": 1,
       "rostered": false
+    },
+    "UCyQQyc5SoZDG1hXg5BjZkEw": {
+      "name": "Aditya Production",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "tech-reviews": {
@@ -814,6 +839,11 @@
     },
     "UCMiJRAwDNSNzuYeN2uWa0pA": {
       "name": "Mrwhosetheboss",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCzoBk0tFboHpD84XhWnNFKA": {
+      "name": "Adam Talks Tech",
       "accepted": 1,
       "rostered": false
     }
