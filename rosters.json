@@ -198,6 +198,11 @@
       "name": "AI Master",
       "accepted": 1,
       "rostered": false
+    },
+    "UCA-mWX9CvCTVFWRMb9bKc9w": {
+      "name": "Dan Martell",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
@@ -280,6 +285,11 @@
       "name": "Harsha Bhogle",
       "accepted": 1,
       "rostered": false
+    },
+    "UCkCGANrihzExmu9QiqZpPlQ": {
+      "name": "How Money Works",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "wild-projects": {
@@ -342,6 +352,11 @@
       "name": "Rustic Roots Build",
       "accepted": 1,
       "rostered": false
+    },
+    "UCF9VB31OEHD5Dct0dQ5mJaw": {
+      "name": "Simple Life",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "sports-stories": {
@@ -387,6 +402,11 @@
     },
     "UCIVcNeIMGmiK03J1VNlcdqg": {
       "name": "Craig Bryant - The Table Tennis Service Guy",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCYalWwW79BdxmMTKUyBFj5g": {
+      "name": "Shubhankar Mishra ",
       "accepted": 1,
       "rostered": false
     }
@@ -449,6 +469,11 @@
     },
     "UCw9nAWsTfosuUeWYNDUmVdg": {
       "name": "Britt Pearce",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UC_2PQl7lIT73-TYs1IVjZtA": {
+      "name": "Law & Crime with Gina",
       "accepted": 1,
       "rostered": false
     }
@@ -548,6 +573,11 @@
       "name": "snappiness",
       "accepted": 1,
       "rostered": false
+    },
+    "UCg45A-ph7Eu8jQgfrwDkHLg": {
+      "name": "Plasma Channel",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "science-aha": {
@@ -590,6 +620,11 @@
       "name": "WIRED",
       "accepted": 1,
       "rostered": false
+    },
+    "UCFVgMAc_1TmD0KgzS_Ej-3Q": {
+      "name": "Parker Edmondson",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "small-business": {
@@ -620,7 +655,7 @@
     },
     "UCcyq283he07B7_KUX07mmtA": {
       "name": "Business Insider",
-      "accepted": 2,
+      "accepted": 3,
       "rostered": false
     },
     "UCYbOLE3Da8TrxkjPN9w84ZA": {
@@ -734,6 +769,11 @@
       "name": "Aditya Production",
       "accepted": 1,
       "rostered": false
+    },
+    "UCA_2T-r67qNz6UU4uAd-new": {
+      "name": "RumpelstiltskinTapes",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "tech-reviews": {
@@ -844,6 +884,11 @@
     },
     "UCzoBk0tFboHpD84XhWnNFKA": {
       "name": "Adam Talks Tech",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCxhjeJe7yDd48DCCQ2NnzEA": {
+      "name": "Matt Keil",
       "accepted": 1,
       "rostered": false
     }

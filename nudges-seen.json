@@ -99,6 +99,10 @@
     {
       "id": "sunrise",
       "date": "2026-12-20"
+    },
+    {
+      "id": "creek-path-bike",
+      "date": "2026-12-21"
     }
   ],
   "cycle": [
@@ -126,6 +130,7 @@
     "chautauqua",
     "photo-walk",
     "run",
-    "sunrise"
+    "sunrise",
+    "creek-path-bike"
   ]
 }
