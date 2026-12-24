@@ -2,7 +2,7 @@
   "design-craft": {
     "UC_zQ777U6YTyatP3P1wi3xw": {
       "name": "NEVER TOO SMALL",
-      "accepted": 17,
+      "accepted": 18,
       "rostered": false
     },
     "UCc6L2C09Gs6euMoUyqiz02Q": {
@@ -64,6 +64,11 @@
       "name": "Davidignaz",
       "accepted": 1,
       "rostered": false
+    },
+    "UCwQVux_lVkRPNygSdpF6QJw": {
+      "name": "Vhin Project",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "design-ideas": {
@@ -109,6 +114,11 @@
     },
     "UCtI_LYwMlR7Ix0Dr2P-t0gg": {
       "name": "Right of the Bell",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCaipqYFk8bhIs1Gyqmm_Yxg": {
+      "name": "Design Seed",
       "accepted": 1,
       "rostered": false
     }
@@ -213,6 +223,11 @@
       "name": "Grace Leung",
       "accepted": 1,
       "rostered": false
+    },
+    "UCgscS8mBsQZ5sFRkJIFWD7Q": {
+      "name": "Jay E | RoboNuggets",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
@@ -310,6 +325,11 @@
       "name": "Aussie Money Fix",
       "accepted": 1,
       "rostered": false
+    },
+    "UC2LGJOGhTCiGXWnggwkuC7w": {
+      "name": "Beebs Kelley",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "wild-projects": {
@@ -330,7 +350,7 @@
     },
     "UCIMXKin1fXXCeq2UJePJEog": {
       "name": "My Self Reliance",
-      "accepted": 10,
+      "accepted": 11,
       "rostered": false
     },
     "UCjvOsXZ-UOSIkAJSu_i_6kQ": {
@@ -444,12 +464,17 @@
       "name": "J23HART",
       "accepted": 1,
       "rostered": false
+    },
+    "UCfMEzOjozKzWVc1LHTidVhQ": {
+      "name": "ዛሬ አትሌቲክስ ߊ Zare Athletics",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "watch-dealing": {
     "UCv2sL-VAAMN8piWatCR_SdA": {
       "name": "Mr. Watchman",
-      "accepted": 13,
+      "accepted": 14,
       "rostered": false
     },
     "UCe1kfRRCvtELtPQW82y7HZg": {
@@ -616,6 +641,11 @@
     },
     "UCvPSeOueRUZzyFpOJmUZYXA": {
       "name": "Robert Skinner",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UC1iNAqzpZw9wFl8HmtwqCnA": {
+      "name": "Cut Transform Glue",
       "accepted": 1,
       "rostered": false
     }
@@ -824,6 +854,11 @@
       "name": "Dan Mace",
       "accepted": 1,
       "rostered": false
+    },
+    "UC3KTMQwLhXp-e2PNHl4UqgQ": {
+      "name": "Horror Skunx 2",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "tech-reviews": {
@@ -949,6 +984,11 @@
     },
     "UCqsd3a_fSUhYDQVpZeLt75w": {
       "name": "Rohit chouhan",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCst-PM5gRep0iCpCbGMf9LA": {
+      "name": "TechTalkTV",
       "accepted": 1,
       "rostered": false
     }

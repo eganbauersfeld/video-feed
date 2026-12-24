@@ -111,6 +111,10 @@
     {
       "id": "stargaze",
       "date": "2026-12-23"
+    },
+    {
+      "id": "bake",
+      "date": "2026-12-24"
     }
   ],
   "cycle": [
@@ -141,6 +145,7 @@
     "sunrise",
     "creek-path-bike",
     "snow-play",
-    "stargaze"
+    "stargaze",
+    "bake"
   ]
 }
