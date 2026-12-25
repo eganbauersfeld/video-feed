@@ -32,12 +32,12 @@
     },
     "UCjaLUGRWgHoYKNX7FYch-cA": {
       "name": "A Micro Apartment Life",
-      "accepted": 2,
+      "accepted": 3,
       "rostered": false
     },
     "UCIEMDMUUeN19mozbGDw9VLA": {
       "name": "66Wallet",
-      "accepted": 2,
+      "accepted": 3,
       "rostered": false
     },
     "UCGznz4NfW5iymkvn1l40qyA": {
@@ -74,7 +74,7 @@
   "design-ideas": {
     "UCFzr6ae9Uv-a_tCmHmkw49g": {
       "name": "Eric Strebel",
-      "accepted": 9,
+      "accepted": 10,
       "rostered": false
     },
     "UC6n8I1UDTKP1IWjQMg6_TwA": {
@@ -126,7 +126,7 @@
   "claude-building": {
     "UCrDwWp7EBBv4NwvScIpBDOA": {
       "name": "Anthropic",
-      "accepted": 7,
+      "accepted": 8,
       "rostered": false
     },
     "UCxLzvFAUbpdNUIh0hGsEH0w": {
@@ -330,6 +330,11 @@
       "name": "Beebs Kelley",
       "accepted": 1,
       "rostered": false
+    },
+    "UCBMfSQFioD0Zres22AKitUw": {
+      "name": "THE OWNERS",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "wild-projects": {
@@ -405,6 +410,11 @@
     },
     "UCUzZVzGTkxdIDSyiyVp-Gyw": {
       "name": "KARINA WILD. Bushcraft and Survival",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCxYHaQCoHrhNwNqcdMdEGVQ": {
+      "name": "Alone with the Forest",
       "accepted": 1,
       "rostered": false
     }
@@ -534,6 +544,11 @@
     },
     "UC_2PQl7lIT73-TYs1IVjZtA": {
       "name": "Law & Crime with Gina",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCSebdzr3_pcmHVx9GHvXkfQ": {
+      "name": "Kai Leingang (WATCHVICE)",
       "accepted": 1,
       "rostered": false
     }
@@ -730,7 +745,7 @@
     },
     "UCcyq283he07B7_KUX07mmtA": {
       "name": "Business Insider",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     },
     "UCYbOLE3Da8TrxkjPN9w84ZA": {
@@ -857,6 +872,11 @@
     },
     "UC3KTMQwLhXp-e2PNHl4UqgQ": {
       "name": "Horror Skunx 2",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UC9hcJJVLPDpCsY3AMM4YPIg": {
+      "name": "Mack's Members",
       "accepted": 1,
       "rostered": false
     }
@@ -989,6 +1009,11 @@
     },
     "UCst-PM5gRep0iCpCbGMf9LA": {
       "name": "TechTalkTV",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCMpTbV2rPiO4a1oSClx0Ngg": {
+      "name": "TechApps Tamil",
       "accepted": 1,
       "rostered": false
     }

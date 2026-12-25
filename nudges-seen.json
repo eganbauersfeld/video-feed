@@ -115,6 +115,10 @@
     {
       "id": "bake",
       "date": "2026-12-24"
+    },
+    {
+      "id": "clean-room",
+      "date": "2026-12-25"
     }
   ],
   "cycle": [
@@ -146,6 +150,7 @@
     "creek-path-bike",
     "snow-play",
     "stargaze",
-    "bake"
+    "bake",
+    "clean-room"
   ]
 }
