@@ -228,12 +228,17 @@
       "name": "Jay E | RoboNuggets",
       "accepted": 1,
       "rostered": false
+    },
+    "UCelfWQr9sXVMTvBzviPGlFw": {
+      "name": "AI LABS",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
     "UCgNg3vwj3xt7QOrcIDaHdFg": {
       "name": "PolyMatter",
-      "accepted": 9,
+      "accepted": 10,
       "rostered": false
     },
     "UC-shwXXsAMe80fmxQ2NF8xg": {
@@ -345,7 +350,7 @@
     },
     "UCMIjEnXruVHtvgSVf6TgfUg": {
       "name": "Wranglerstar",
-      "accepted": 3,
+      "accepted": 4,
       "rostered": false
     },
     "UCuFptQhYGG584OSbY1-gIyQ": {
@@ -551,6 +556,11 @@
       "name": "Kai Leingang (WATCHVICE)",
       "accepted": 1,
       "rostered": false
+    },
+    "UC9DYPSXYcyerkp58vjzePTA": {
+      "name": "Chris Farman ",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "clever-builds": {
@@ -663,6 +673,11 @@
       "name": "Cut Transform Glue",
       "accepted": 1,
       "rostered": false
+    },
+    "UCCsiAKRKcgzA_372WbXNBaw": {
+      "name": "Dr. Steve Turley",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "science-aha": {
@@ -673,7 +688,7 @@
     },
     "UCoxcjq-8xIDTYp3uz647V5A": {
       "name": "Numberphile",
-      "accepted": 9,
+      "accepted": 10,
       "rostered": false
     },
     "UCShHFwKyhcDo3g7hr4f1R8A": {
@@ -735,7 +750,7 @@
     },
     "UCrvchO1h6lWZAuGaa1LqX9Q": {
       "name": "MoreMozi",
-      "accepted": 8,
+      "accepted": 9,
       "rostered": false
     },
     "UChFahjDeMBV67DSXiF5pwBA": {
@@ -797,7 +812,7 @@
     },
     "UC3DkFux8Iv-aYnTRWzwaiBA": {
       "name": "Peter McKinnon",
-      "accepted": 6,
+      "accepted": 7,
       "rostered": false
     },
     "UCLE9WBR_kzt7IdFYVx5TGnA": {
@@ -1014,6 +1029,11 @@
     },
     "UCMpTbV2rPiO4a1oSClx0Ngg": {
       "name": "TechApps Tamil",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCiZjhYfedn4ml6U9fBJ6fgg": {
+      "name": "Kevin Thai",
       "accepted": 1,
       "rostered": false
     }
