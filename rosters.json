@@ -233,6 +233,11 @@
       "name": "AI LABS",
       "accepted": 1,
       "rostered": false
+    },
+    "UCV03SRZXJEz-hchIAogeJOg": {
+      "name": "Claude",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "business-strategy": {
@@ -340,6 +345,11 @@
       "name": "THE OWNERS",
       "accepted": 1,
       "rostered": false
+    },
+    "UCcA2aJFGGbSHVuqVp23rJlw": {
+      "name": "Money Chuck",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "wild-projects": {
@@ -420,6 +430,11 @@
     },
     "UCxYHaQCoHrhNwNqcdMdEGVQ": {
       "name": "Alone with the Forest",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCIea0rzN3_dbar0baepetAg": {
+      "name": "OFF GRID w/ JLG Woodscapes",
       "accepted": 1,
       "rostered": false
     }
@@ -561,6 +576,11 @@
       "name": "Chris Farman ",
       "accepted": 1,
       "rostered": false
+    },
+    "UCETrvTVSuKzVDH_AvdZg9_w": {
+      "name": "Storyline English ",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "clever-builds": {
@@ -676,6 +696,11 @@
     },
     "UCCsiAKRKcgzA_372WbXNBaw": {
       "name": "Dr. Steve Turley",
+      "accepted": 1,
+      "rostered": false
+    },
+    "UCJMowYtxtfkk_T3aQ5TG8Sg": {
+      "name": "Evolving AI",
       "accepted": 1,
       "rostered": false
     }
@@ -1036,6 +1061,11 @@
       "name": "Kevin Thai",
       "accepted": 1,
       "rostered": false
+    },
+    "UCiQMYozSSTkJ2twtZM1bG9w": {
+      "name": "zollotech",
+      "accepted": 1,
+      "rostered": false
     }
   },
   "big-creators-standouts": {
@@ -1046,7 +1076,7 @@
     },
     "UCX6OQ3DkcsbYNE6H8uQQuVA": {
       "name": "MrBeast",
-      "accepted": 2,
+      "accepted": 3,
       "rostered": false
     }
   }

@@ -123,6 +123,10 @@
     {
       "id": "photo-cleanup",
       "date": "2026-12-26"
+    },
+    {
+      "id": "plan-tomorrow",
+      "date": "2026-12-27"
     }
   ],
   "cycle": [
@@ -156,6 +160,7 @@
     "stargaze",
     "bake",
     "clean-room",
-    "photo-cleanup"
+    "photo-cleanup",
+    "plan-tomorrow"
   ]
 }
