@@ -36,7 +36,7 @@ export default {
   },
 
   youtube: {
-    dailyUnitCap: 500, // hard stop; a normal day uses about 115 of the 10,000 quota
+    dailyUnitCap: 500, // hard stop; a normal day uses about 110 of the 10,000 quota
     minSeconds: 181, // Shorts run up to 3:00
   },
 

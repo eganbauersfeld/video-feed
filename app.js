@@ -27,7 +27,7 @@
     hidden: `hidden:${today}`,      // channels hidden today; channels.json makes it permanent
   });
 
-  // Videos played or marked "Seen it" on this device. (The daily build never repeats a served video anyway.)
+  // Videos played or marked "Seen it" or "Not interested" on this device. (The daily build never repeats a served video anyway.)
   const seenIds = () => new Set(store.get("seen", []));
   function markSeen(id) {
     const ids = seenIds();
@@ -178,16 +178,19 @@
       if (!locked) {
         const actions = document.createElement("div");
         actions.className = "actions";
-        const seenBtn = document.createElement("button");
-        seenBtn.type = "button";
-        seenBtn.textContent = "Seen it";
-        seenBtn.setAttribute("aria-label", `Seen it: ${p.title}`);
-        seenBtn.addEventListener("click", () => {
-          markSeen(p.videoId);
-          store.set(k().played, store.get(k().played, []).filter((id) => id !== p.videoId));
-          renderFeed();
-        });
-        actions.append(seenBtn);
+        // Both drop the video for good; the daily build never serves the same video twice.
+        for (const label of ["Seen it", "Not interested"]) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.textContent = label;
+          btn.setAttribute("aria-label", `${label}: ${p.title}`);
+          btn.addEventListener("click", () => {
+            markSeen(p.videoId);
+            store.set(k().played, store.get(k().played, []).filter((id) => id !== p.videoId));
+            renderFeed();
+          });
+          actions.append(btn);
+        }
         if (p.channelId) {
           // Opens a prefilled GitHub issue; submitting it removes the channel from channels.json.
           const hide = document.createElement("a");

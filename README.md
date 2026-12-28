@@ -23,10 +23,10 @@ This is the free YouTube Data API. No paid API is used.
 
 | Step | Units |
 |---|---|
-| Newest uploads: 57 channels × 1 page | 57 |
-| Duration and views of those videos, 50 per call | ~57 |
+| Newest uploads: 1 page per channel | ~55 |
+| Duration and views of those videos, 50 per call | ~50 |
 | Check that the final picks still play | 1–2 |
-| **Normal day** | **~115** |
+| **Normal day** | **~110** |
 | Back catalog, first few days only | up to ~385 |
 
 Hard-capped at 500 in `config.mjs`. The free quota is 10,000.
@@ -42,7 +42,7 @@ Edit `channels.json`: one line per channel with `name`, `id` and an optional `la
 - **Start of the day:** pick 20, 30, 60 or 75 minutes. The calendar's suggestion is highlighted. Once you pick, it's locked until midnight. The choice is saved on each device separately.
 - **Top:** the nudge, then the minute meter. It turns amber at 80% and red at 100%. It counts only seconds actually played (YouTube IFrame API), stored on each device per local date, and resets at midnight.
 - **At 100%:** the current video can finish, then every other pick greys out and the nudge becomes the main message. There's no override.
-- **Seen it** removes a video without playing it. Playing one marks it seen too.
+- **Seen it** and **Not interested** both remove a video without playing it, for good. Playing one marks it seen too.
 - **Watching:** a pick opens on its own view with a youtube-nocookie embed. Related videos are off, autoplay is off, and the title links and end screen are covered. Nothing on the page links out to youtube.com.
 
 ## Files
