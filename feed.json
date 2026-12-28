@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-28T01:35:35.661Z",
+  "generatedAt": "2026-12-28T03:07:45.381Z",
   "dayType": "normal",
   "eventCount": null,
   "budgetMinutes": 30,
@@ -10,7 +10,7 @@
     "high": 52,
     "low": 23,
     "condition": "cloudy",
-    "precipChance": 1,
+    "precipChance": 0,
     "goodWeather": true,
     "snow": false,
     "clearNight": true
@@ -26,136 +26,136 @@
   },
   "picks": [
     {
-      "videoId": "xYOD5o-uoqM",
-      "title": "I Didn't Cheat.",
-      "channel": "More Magnus",
-      "channelId": "UCfsbn7NkF2n4KQp2XBluz_g",
+      "videoId": "5TMd7WGytBs",
+      "title": "How to NOT Be Weird At Parties",
+      "channel": "Speeed",
+      "channelId": "UC_mmaVYaFmlfdxuKb6U69Yw",
       "thread": null,
-      "seconds": 1011,
-      "published": "2026-12-26T18:14:11Z",
+      "seconds": 1003,
+      "published": "2026-12-21T21:01:03Z",
       "older": false,
-      "why": "New, 1 day ago"
+      "why": "New, 6 days ago"
     },
     {
-      "videoId": "Vd0ZKnoib7A",
-      "title": "I Finally Have My Dream Job",
-      "channel": "Mark Rober",
-      "channelId": "UCY1kMZp36IQSyNx_9h4mpCg",
+      "videoId": "dsmoDimBQcE",
+      "title": "£20k Private Flight Experience | Worth It???",
+      "channel": "Eddie Hall",
+      "channelId": "UCTEpWW26-LKVvIP9mZkvlRw",
       "thread": null,
-      "seconds": 549,
-      "published": "2026-12-25T14:00:01Z",
+      "seconds": 659,
+      "published": "2026-12-20T18:00:28Z",
       "older": false,
-      "why": "New, 2 days ago"
+      "why": "New, 7 days ago"
     },
     {
-      "videoId": "3lDbpRimOrE",
-      "title": "Extreme Testing Cheap Mopeds!",
-      "channel": "Sickos",
-      "channelId": "UCo3jL24p7R40vAD0TvZtTTA",
+      "videoId": "kkTz5ZPNZdA",
+      "title": "If the Electricity Fails...",
+      "channel": "colinfurze",
+      "channelId": "UCp68_FLety0O-n9QU6phsgw",
       "thread": null,
-      "seconds": 2416,
-      "published": "2026-12-25T03:25:55Z",
+      "seconds": 1054,
+      "published": "2026-12-20T16:00:12Z",
       "older": false,
-      "why": "New, 2 days ago"
+      "why": "New, 7 days ago"
     },
     {
-      "videoId": "n6Ygsajbwis",
-      "title": "Inside the Life of a Creative Who Downsized to a Compact Melbourne Apartment",
-      "channel": "Never Too Small",
-      "channelId": "UC_zQ777U6YTyatP3P1wi3xw",
-      "thread": "Beautiful design & making",
-      "seconds": 1375,
-      "published": "2026-12-24T05:00:23Z",
-      "older": false,
-      "why": "New, 3 days ago"
-    },
-    {
-      "videoId": "UuPoIBXOttw",
-      "title": "OnePlus 16 Review But I Respect Your Time",
-      "channel": "MKBHD",
-      "channelId": "UCBJycsmduvYEL83R_U4JriQ",
-      "thread": "Tech",
-      "seconds": 467,
-      "published": "2026-12-23T21:05:39Z",
-      "older": false,
-      "why": "New, 4 days ago"
-    },
-    {
-      "videoId": "7OFVKTmT1pI",
-      "title": "Foldable Phones Should Have Failed. Why Didn’t They?",
-      "channel": "Mrwhosetheboss",
-      "channelId": "UCMiJRAwDNSNzuYeN2uWa0pA",
-      "thread": "Tech",
-      "seconds": 891,
-      "published": "2026-12-23T11:13:38Z",
-      "older": false,
-      "why": "New, 4 days ago"
-    },
-    {
-      "videoId": "xbKC_n943HA",
-      "title": "Anyone Can Flip These AFFORDABLE Watches",
-      "channel": "Vookum",
-      "channelId": "UCkSjEY0XyPdPouTs_YqOoQA",
-      "thread": "Watch dealing",
-      "seconds": 1165,
-      "published": "2026-12-22T23:00:12Z",
-      "older": false,
-      "why": "New, 5 days ago"
-    },
-    {
-      "videoId": "AIaGzigoxgw",
-      "title": "I Made an Unbeatable Air Hockey Robot",
-      "channel": "From Scratch",
-      "channelId": "UCniqJdv-ZQHj1w1Xg6eLWYA",
-      "thread": "Clever builds",
-      "seconds": 1025,
-      "published": "2026-12-22T22:54:21Z",
-      "older": false,
-      "why": "New, 5 days ago"
-    },
-    {
-      "videoId": "JIEVJIVPzms",
-      "title": "I sunk my $100,000 Grenadier (Ineos Testing Part 2)",
-      "channel": "WhistlinDiesel1000",
-      "channelId": "UCxaW7zwRupQmHvRTVpi10PA",
-      "thread": null,
-      "seconds": 1363,
-      "published": "2026-12-22T18:35:35Z",
-      "older": false,
-      "why": "New, 5 days ago"
-    },
-    {
-      "videoId": "8xNNxHpP9Hw",
-      "title": "Why do toilet paper dispensers have to be so boring",
-      "channel": "Simone Giertz",
-      "channelId": "UC3KEoMzNz8eYnwBC34RaKCQ",
-      "thread": null,
-      "seconds": 874,
-      "published": "2026-12-22T18:03:10Z",
-      "older": false,
-      "why": "New, 5 days ago"
-    },
-    {
-      "videoId": "9idGEqk0DXA",
-      "title": "Dynamics: Lesson 28 - Principle of Linear Impulse and Momentum",
+      "videoId": "vQMglXEGRSw",
+      "title": "Dynamics - Lesson 29: Linear Impulse and Momentum Example",
       "channel": "Jeff Hanson",
       "channelId": "UCXKW_dKcpFh358S1rV5qBDw",
       "thread": null,
-      "seconds": 945,
-      "published": "2026-12-22T15:30:16Z",
+      "seconds": 641,
+      "published": "2026-12-20T03:13:08Z",
       "older": false,
-      "why": "New, 5 days ago"
+      "why": "New, 7 days ago"
     },
     {
-      "videoId": "AYJb2HVLPHY",
-      "title": "Doomsday: What Next, with Marvel Head Kevin Feige",
+      "videoId": "o2B3EuX8qRY",
+      "title": "The Reason I'll NEVER Go Caving EVER Again...",
+      "channel": "More Magnus",
+      "channelId": "UCfsbn7NkF2n4KQp2XBluz_g",
+      "thread": null,
+      "seconds": 1047,
+      "published": "2026-12-19T17:43:08Z",
+      "older": false,
+      "why": "New, 8 days ago"
+    },
+    {
+      "videoId": "wuKlZtYJzCA",
+      "title": "It Took 2 HELICOPTERS and 4 YEARS to make this video (U.S. Coast Guard) - Smarter Every Day 319",
+      "channel": "SmarterEveryDay",
+      "channelId": "UC6107grRI4m0o2-emgoDnAA",
+      "thread": "Science & math aha",
+      "seconds": 2273,
+      "published": "2026-12-19T15:01:27Z",
+      "older": false,
+      "why": "New, 8 days ago"
+    },
+    {
+      "videoId": "565uU9YEP18",
+      "title": "I'm Sorry for Starting This",
+      "channel": "MKBHD",
+      "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+      "thread": "Tech",
+      "seconds": 821,
+      "published": "2026-12-19T02:11:29Z",
+      "older": false,
+      "why": "New, 9 days ago"
+    },
+    {
+      "videoId": "GZ5yON9Bhpk",
+      "title": "Big New Announcement with Dario Amodei (EXCLUSIVE)",
       "channel": "Cleo Abram",
       "channelId": "UC415bOPUcGSamy543abLmRA",
       "thread": "Science & math aha",
-      "seconds": 3963,
-      "published": "2026-12-22T14:16:22Z",
+      "seconds": 3597,
+      "published": "2026-12-17T17:09:12Z",
       "older": false,
-      "why": "New, 5 days ago"
+      "why": "New, 10 days ago"
+    },
+    {
+      "videoId": "NVu8vSZH37g",
+      "title": "Couple’s Creative DIY Renovation of a Small Amsterdam Apartment, 40sqm/431sqft",
+      "channel": "Never Too Small",
+      "channelId": "UC_zQ777U6YTyatP3P1wi3xw",
+      "thread": "Beautiful design & making",
+      "seconds": 1132,
+      "published": "2026-12-17T05:00:42Z",
+      "older": false,
+      "why": "New, 10 days ago"
+    },
+    {
+      "videoId": "tsbOuwO2YlA",
+      "title": "I Said No...",
+      "channel": "Vookum",
+      "channelId": "UCkSjEY0XyPdPouTs_YqOoQA",
+      "thread": "Watch dealing",
+      "seconds": 929,
+      "published": "2026-12-16T23:00:20Z",
+      "older": false,
+      "why": "New, 11 days ago"
+    },
+    {
+      "videoId": "FKPw0JcmFrE",
+      "title": "Smartphone Awards 2026!",
+      "channel": "MKBHD",
+      "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+      "thread": "Tech",
+      "seconds": 2013,
+      "published": "2026-12-16T22:47:30Z",
+      "older": false,
+      "why": "New, 11 days ago"
+    },
+    {
+      "videoId": "9c5I5UNvXLk",
+      "title": "I Swapped My Sister's Baby For A Lookalike",
+      "channel": "Max Fosh",
+      "channelId": "UCb31gOY6OD8ES0zP8M0GhAw",
+      "thread": null,
+      "seconds": 584,
+      "published": "2026-12-16T17:00:35Z",
+      "older": false,
+      "why": "New, 11 days ago"
     }
   ]
 }
