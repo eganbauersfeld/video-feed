@@ -1,140 +1,161 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-28T03:07:45.381Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T22:13:14.908Z",
   "dayType": "normal",
   "eventCount": null,
   "budgetMinutes": 30,
   "weather": {
     "location": "boulder",
     "label": "Boulder, CO",
-    "high": 52,
+    "high": 46,
     "low": 23,
     "condition": "cloudy",
     "precipChance": 0,
     "goodWeather": true,
     "snow": false,
-    "clearNight": true
+    "clearNight": false
   },
   "nudge": {
-    "id": "plan-tomorrow",
-    "minutes": 10,
+    "id": "read-chapter",
+    "minutes": 30,
     "lines": {
-      "normal": "Instead of another video: plan tomorrow so it's not a scroll day.",
-      "warn": "6 min left. After this, plan tomorrow so it's not a scroll day?",
-      "done": "Screen's done for today. Plan tomorrow so it's not a scroll day."
+      "normal": "Instead of another video: read one chapter of a book.",
+      "warn": "6 min left. After this, read one chapter of a book?",
+      "done": "Screen's done for today. Read one chapter of a book."
     }
   },
   "picks": [
     {
-      "videoId": "5TMd7WGytBs",
-      "title": "How to NOT Be Weird At Parties",
-      "channel": "Speeed",
-      "channelId": "UC_mmaVYaFmlfdxuKb6U69Yw",
+      "videoId": "7C_1lYnSCUU",
+      "title": "STORROR AWARDS 2026",
+      "channel": "STORROR",
+      "channelId": "UCdPui8EYr_sX6q1xNXCRPXg",
       "thread": null,
-      "seconds": 1003,
-      "published": "2026-12-21T21:01:03Z",
+      "seconds": 1456,
+      "published": "2026-12-28T17:00:34Z",
       "older": false,
-      "why": "New, 6 days ago"
+      "why": "New in the last day"
     },
     {
-      "videoId": "kkTz5ZPNZdA",
-      "title": "If the Electricity Fails...",
-      "channel": "colinfurze",
-      "channelId": "UCp68_FLety0O-n9QU6phsgw",
+      "videoId": "3Guz8oU52rY",
+      "title": "I Investigated the Teen Peptide Epidemic...",
+      "channel": "Jesse James West",
+      "channelId": "UCEjIjshJ8bvvCkGNk0pkYcA",
+      "thread": "Big creators",
+      "seconds": 1528,
+      "published": "2026-12-28T17:00:07Z",
+      "older": false,
+      "why": "New in the last day"
+    },
+    {
+      "videoId": "dLflwvcjefM",
+      "title": "I Rode a Mini Motorbike on the World's Deadliest Road",
+      "channel": "Zac Alsop",
+      "channelId": "UCcjx6m03fZwtRBFn1Cf7kKQ",
       "thread": null,
-      "seconds": 1054,
-      "published": "2026-12-20T16:00:12Z",
+      "seconds": 3872,
+      "published": "2026-12-28T13:00:27Z",
       "older": false,
-      "why": "New, 7 days ago"
+      "why": "New in the last day"
     },
     {
-      "videoId": "o2B3EuX8qRY",
-      "title": "The Reason I'll NEVER Go Caving EVER Again...",
-      "channel": "More Magnus",
-      "channelId": "UCfsbn7NkF2n4KQp2XBluz_g",
-      "thread": null,
-      "seconds": 1047,
-      "published": "2026-12-19T17:43:08Z",
-      "older": false,
-      "why": "New, 8 days ago"
-    },
-    {
-      "videoId": "wuKlZtYJzCA",
-      "title": "It Took 2 HELICOPTERS and 4 YEARS to make this video (U.S. Coast Guard) - Smarter Every Day 319",
-      "channel": "SmarterEveryDay",
-      "channelId": "UC6107grRI4m0o2-emgoDnAA",
-      "thread": "Science & math aha",
-      "seconds": 2273,
-      "published": "2026-12-19T15:01:27Z",
-      "older": false,
-      "why": "New, 8 days ago"
-    },
-    {
-      "videoId": "565uU9YEP18",
-      "title": "I'm Sorry for Starting This",
-      "channel": "MKBHD",
-      "channelId": "UCBJycsmduvYEL83R_U4JriQ",
-      "thread": "Tech",
-      "seconds": 821,
-      "published": "2026-12-19T02:11:29Z",
-      "older": false,
-      "why": "New, 9 days ago"
-    },
-    {
-      "videoId": "GZ5yON9Bhpk",
-      "title": "Big New Announcement with Dario Amodei (EXCLUSIVE)",
+      "videoId": "mcLOZrgNmsw",
+      "title": "The Shipwreck No One Could Find",
       "channel": "Cleo Abram",
       "channelId": "UC415bOPUcGSamy543abLmRA",
       "thread": "Science & math aha",
-      "seconds": 3597,
-      "published": "2026-12-17T17:09:12Z",
+      "seconds": 695,
+      "published": "2026-12-28T12:45:14Z",
       "older": false,
-      "why": "New, 10 days ago"
+      "why": "New in the last day"
     },
     {
-      "videoId": "NVu8vSZH37g",
-      "title": "Couple’s Creative DIY Renovation of a Small Amsterdam Apartment, 40sqm/431sqft",
-      "channel": "Never Too Small",
-      "channelId": "UC_zQ777U6YTyatP3P1wi3xw",
-      "thread": "Beautiful design & making",
-      "seconds": 1132,
-      "published": "2026-12-17T05:00:42Z",
+      "videoId": "hUYP14z7zOQ",
+      "title": "I Recreated Video Games in Real Life",
+      "channel": "MrBeast",
+      "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+      "thread": "Big creators",
+      "seconds": 1386,
+      "published": "2026-12-16T17:00:07Z",
       "older": false,
-      "why": "New, 10 days ago"
+      "why": "New, 12 days ago"
     },
     {
-      "videoId": "tsbOuwO2YlA",
-      "title": "I Said No...",
+      "videoId": "Dcfc4CezDy0",
+      "title": "Very Normal Video",
+      "channel": "Michael Reeves",
+      "channelId": "UCtHaxi4GTYDpJgMSGy7AeSw",
+      "thread": "Clever builds",
+      "seconds": 2466,
+      "published": "2026-12-16T15:38:07Z",
+      "older": false,
+      "why": "New, 12 days ago"
+    },
+    {
+      "videoId": "eIIm2M3Vwl8",
+      "title": "I Bought a Polaris Slingshot just to destroy it.",
+      "channel": "WhistlinDiesel1000",
+      "channelId": "UCxaW7zwRupQmHvRTVpi10PA",
+      "thread": null,
+      "seconds": 1897,
+      "published": "2026-12-15T22:42:38Z",
+      "older": false,
+      "why": "New, 12 days ago"
+    },
+    {
+      "videoId": "8Au9r2__H4E",
+      "title": "$3,000,000 For ONE Watch??",
       "channel": "Vookum",
       "channelId": "UCkSjEY0XyPdPouTs_YqOoQA",
       "thread": "Watch dealing",
-      "seconds": 929,
-      "published": "2026-12-16T23:00:20Z",
+      "seconds": 992,
+      "published": "2026-12-14T23:30:06Z",
       "older": false,
-      "why": "New, 11 days ago"
+      "why": "New, 13 days ago"
     },
     {
-      "videoId": "FKPw0JcmFrE",
-      "title": "Smartphone Awards 2026!",
-      "channel": "MKBHD",
-      "channelId": "UCBJycsmduvYEL83R_U4JriQ",
-      "thread": "Tech",
-      "seconds": 2013,
-      "published": "2026-12-16T22:47:30Z",
+      "videoId": "mX8-5LKAWfc",
+      "title": "I made a desk you will never be bored at...",
+      "channel": "Man Made",
+      "channelId": "UCSNgS5ZY7JudYXoK6N3dqFA",
+      "thread": "Beautiful design & making",
+      "seconds": 2945,
+      "published": "2026-12-14T18:00:13Z",
       "older": false,
-      "why": "New, 11 days ago"
+      "why": "New, 14 days ago"
     },
     {
-      "videoId": "9c5I5UNvXLk",
-      "title": "I Swapped My Sister's Baby For A Lookalike",
-      "channel": "Max Fosh",
-      "channelId": "UCb31gOY6OD8ES0zP8M0GhAw",
+      "videoId": "vcbt69-zibM",
+      "title": "Inside America’s Most Expensive University Gyms! ($110,000/Year)",
+      "channel": "Jesse James West",
+      "channelId": "UCEjIjshJ8bvvCkGNk0pkYcA",
+      "thread": "Big creators",
+      "seconds": 2178,
+      "published": "2026-12-13T16:59:35Z",
+      "older": false,
+      "why": "New, 15 days ago"
+    },
+    {
+      "videoId": "ARcZhncbsxo",
+      "title": "Every Type of Jacket Explained",
+      "channel": "Speeed",
+      "channelId": "UC_mmaVYaFmlfdxuKb6U69Yw",
       "thread": null,
-      "seconds": 584,
-      "published": "2026-12-16T17:00:35Z",
+      "seconds": 1589,
+      "published": "2026-12-12T21:15:28Z",
       "older": false,
-      "why": "New, 11 days ago"
+      "why": "New, 16 days ago"
+    },
+    {
+      "videoId": "ErNJg_vCrBs",
+      "title": "They Thought This Richard Mille Was ONLY $115,000...",
+      "channel": "Vookum",
+      "channelId": "UCkSjEY0XyPdPouTs_YqOoQA",
+      "thread": "Watch dealing",
+      "seconds": 1796,
+      "published": "2026-12-10T23:30:09Z",
+      "older": false,
+      "why": "New, 17 days ago"
     }
-  ],
-  "resetTime": "2026-12-27-a"
+  ]
 }
