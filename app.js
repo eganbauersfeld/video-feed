@@ -348,6 +348,12 @@
     } catch {
       feed = null;
     }
+    // One-time reset of today's watched minutes, sent in feed.json. The next daily build drops it.
+    if (feed?.resetTime && feed.date === today && store.get("resetDone", null) !== feed.resetTime) {
+      store.set(k().watched, 0);
+      store.set(k().finishing, null);
+      store.set("resetDone", feed.resetTime);
+    }
     showNudge = nudgeAllowed();
     route();
     renderFeed();
