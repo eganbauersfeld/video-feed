@@ -45,6 +45,12 @@ Edit `channels.json`: one line per channel with `name`, `id` and an optional `la
 - **Seen it** and **Not interested** both remove a video without playing it, for good. Playing one marks it seen too.
 - **Watching:** a pick opens on its own view with a youtube-nocookie embed. Related videos are off, autoplay is off, and the title links and end screen are covered. Nothing on the page links out to youtube.com.
 
+### Phone and computer stats
+
+The bottom of the page shows time watched today and over the last 7 days, split into phone and computer. Computer time includes YouTube itself, from the [YouTube Wait](https://github.com/eganbauersfeld/youtube-wait) extension. Phone time is Feed only. It doesn't change the daily limit.
+
+The numbers are shared through `stats-api/`, a small Vercel function with a private store. It holds a random device ID, phone or computer, and seconds per date, and nothing about what was watched. Each device needs the sync code (`https://.../api/stats#code`) pasted in once. To deploy your own, create a Vercel project from `stats-api/`, connect a private Blob store, and set `STATS_CODE` to a long random string.
+
 ## Files
 
 | File | What it is |
@@ -55,6 +61,7 @@ Edit `channels.json`: one line per channel with `name`, `id` and an optional `la
 | `feed.json` | Today's feed (what the page reads) |
 | `seen.json` | Every video ever served, so nothing repeats |
 | `history/watched-hashes.json` | Keyed hashes of my Takeout watch history (see below) |
+| `stats.js`, `stats-api/` | Phone and computer stats, and the function that shares them |
 | `cache/uploads.json`, `nudges-seen.json` | What the pipeline caches |
 
 ## Setup (Windows)
@@ -106,4 +113,4 @@ The repo is public, so the raw history never goes in it. Only keyed hashes do, a
 
 ## Later (not built yet)
 
-- Syncing watch time across devices (it's per-device for now)
+- One shared daily limit across devices (the limit is per device; only the stats are combined)

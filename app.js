@@ -125,6 +125,7 @@
     choosing = chosenMin() === null && feed ? "start" : null;
     renderMeter();
     renderChoose();
+    window.FeedStats.render($("stats"), today);
     const list = $("picks");
     list.textContent = "";
     if (choosing) {
@@ -239,6 +240,7 @@
     store.set(k().watched, watchedSec() + delta);
     if (before < 1 && fraction() >= 1 && currentId) store.set(k().finishing, currentId);
     renderMeter();
+    window.FeedStats.sync(300);
     // End-screen guard: block clicks during the last 20 seconds.
     try {
       const left = player.getDuration() - player.getCurrentTime();
@@ -252,7 +254,7 @@
     ticker = setInterval(tick, 1000);
   }
   function stopTicking() {
-    if (ticker) { tick(); clearInterval(ticker); ticker = null; }
+    if (ticker) { tick(); clearInterval(ticker); ticker = null; window.FeedStats.sync(60); }
   }
 
   function showCover(text, btnText, onClick) {
@@ -357,9 +359,11 @@
     showNudge = nudgeAllowed();
     route();
     renderFeed();
+    window.FeedStats.sync(20);
   }
 
   window.addEventListener("hashchange", route);
+  window.addEventListener("feedstats", () => window.FeedStats.render($("stats"), today));
   document.addEventListener("visibilitychange", () => { if (!document.hidden && $("watch-view").hidden) load(); });
   load();
 

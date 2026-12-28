@@ -1,6 +1,6 @@
 // Minimal service worker: caches the page shell and today's feed.json.
-const VERSION = "feed-v6";
-const SHELL = ["./", "index.html", "app.js", "style.css", "manifest.json", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
+const VERSION = "feed-v7";
+const SHELL = ["./", "index.html", "app.js", "stats.js", "style.css", "manifest.json", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
