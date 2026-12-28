@@ -1,6 +1,6 @@
 # Feed
 
-A replacement for YouTube that helps me watch **less**: every morning it picks a handful of videos that are actually worth my time, from topic "threads" across all of YouTube. A daily minute budget, set by how busy my calendar is, decides how much I can watch, and when it runs out the feed closes until tomorrow.
+A replacement for YouTube that helps me watch **less**: every morning it shows a handful of videos I haven't seen, only from the channels in `channels.json`. No search, no recommendations, no AI. A daily minute budget, set by how busy my calendar is, decides how much I can watch, and when it runs out the feed closes until tomorrow.
 
 Live at https://eganbauersfeld.github.io/video-feed/ (installable as an app).
 
@@ -10,57 +10,52 @@ Every day at about 5am Denver time, the **Refresh feed** GitHub Action runs `scr
 
 1. **Calendar.** Reads my private Google Calendar iCal feed(s) and counts the hours booked between 8am and 10pm. Under 2 hours is a **free** day (75 min), 2–5 hours is **normal** (30 min), and 5+ hours is **busy** (20 min). From Jan 3, 2027 the budget tapers down to floors of 30 / 20 / 15. Only the day type and event count are published; event titles and times never leave the Action.
 2. **Weather.** Today's forecast from Open-Meteo for the location set in `config.mjs`.
-3. **Gather.** For each thread in `threads.json`:
-   - 3 YouTube searches from its seed searches plus queries Claude suggested. Queries rotate so the same one doesn't repeat within about 5 days.
-   - **Older bangers:** videos from the thread's seed and roster channels with at least 3× that channel's median views. Not used for tech-reviews.
-4. **Hard filters**, applied before Claude sees anything. These drop:
-   - Shorts and livestreams
-   - made-for-kids videos
-   - channels under 10k subscribers or younger than 6 months
-   - videos outside the thread's length range
-   - videos under 0.5× their channel's median views, adjusted for how old the video is
-   - anything already shown or already in my watch history
-5. **Judge.** By default this is the free **rules judge** (no AI). It scores each candidate on:
-   - channel trust: a seed channel, a roster channel, or a stranger
-   - performance against the channel's own median views
-   - whether the title matches the thread's topic words in `rules.json`. Strangers have to match by title; trusted channels can match by description.
-   - clickbait signals: ALL CAPS, "!!", emoji, words like "insane"
-
-   It drops anything that hits a block word and keeps the best that clear a threshold, with one video per channel per day. Fewer picks, or none, is fine.
-6. **Mix.** The feed lists every thread's best pick before any thread's second pick, so the minutes you actually watch span several threads.
+3. **Uploads.** Reads the newest uploads of every channel in `channels.json` into `cache/uploads.json`. The back catalog is fetched once, over the first few days.
+4. **Hard filters.** Drops Shorts (3:00 or less, or tagged #shorts), livestreams, premieres and VODs, and anything that can't be embedded.
+5. **Never repeats.** Drops everything in `seen.json` (every video ever put in the feed) and in my watch history.
+6. **Picks 12.** Uploads from the last 30 days come first, newest first. Quiet days fill up with older videos, preferring ones above their channel's median views. Max 2 per channel.
 7. **Nudge.** Picks one "do this instead" suggestion from `nudges.json`, matched to the weather, my location and my biggest free block of time. The same suggestion never repeats within 30 days.
-8. **Learn.** A channel with 3 accepted picks in a thread joins that thread's roster (`rosters.json`).
-9. Commits `feed.json` and the state files, and GitHub Pages serves the page.
+8. Commits `feed.json` and the state files, and GitHub Pages serves the page.
 
 ### API units per day
 
+This is the free YouTube Data API. No paid API is used.
+
 | Step | Units |
 |---|---|
-| Search: 10 threads × 3 × 100 | 3,000 |
-| Video details, channel stats, channel medians (cached 7 days) | ~50–400 |
-| Back catalogs: one-time full scan spread over a few days, then weekly page-1 refresh | ~60–400 |
-| **Total** | **~3,100–3,800**, hard-capped at 6,000 in `config.mjs` |
+| Newest uploads: 57 channels × 1 page | 57 |
+| Duration and views of those videos, 50 per call | ~57 |
+| Check that the final picks still play | 1–2 |
+| **Normal day** | **~115** |
+| Back catalog, first few days only | up to ~385 |
+
+Hard-capped at 500 in `config.mjs`. The free quota is 10,000.
+
+### Add or remove a channel
+
+Edit `channels.json`: one line per channel with `name`, `id` and an optional `label` shown on its cards. To find an ID, open the channel on YouTube, then **More → Share channel → Copy channel ID**. The next daily run picks it up.
+
+**Hide this channel** on a card does the removal for you: it opens a prefilled GitHub issue, and submitting it runs `hide-channel.yml`, which edits `channels.json` and closes the issue. Only issues from the repo owner count.
 
 ### The page
 
 - **Start of the day:** pick 20, 30, 60 or 75 minutes. The calendar's suggestion is highlighted. Once you pick, it's locked until midnight. The choice is saved on each device separately.
 - **Top:** the nudge, then the minute meter. It turns amber at 80% and red at 100%. It counts only seconds actually played (YouTube IFrame API), stored on each device per local date, and resets at midnight.
 - **At 100%:** the current video can finish, then every other pick greys out and the nudge becomes the main message. There's no override.
+- **Seen it** removes a video without playing it. Playing one marks it seen too.
 - **Watching:** a pick opens on its own view with a youtube-nocookie embed. Related videos are off, autoplay is off, and the title links and end screen are covered. Nothing on the page links out to youtube.com.
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `config.mjs` | Every tunable number: budgets, taper, location, unit cap, judge model |
-| `threads.json` | The threads: want/avoid, length range, picks per day, seeds |
-| `rules.json` | Rules judge: topic words, block words and extra searches per thread, plus the global block list |
+| `config.mjs` | Every tunable number: budgets, taper, location, unit cap, picks per day |
+| `channels.json` | The only channels the feed reads |
 | `nudges.json` | "Do this instead" ideas |
-| `channels.json` | Seed channel names resolved to IDs (`npm run resolve-channels`) |
 | `feed.json` | Today's feed (what the page reads) |
 | `seen.json` | Every video ever served, so nothing repeats |
 | `history/watched-hashes.json` | Keyed hashes of my Takeout watch history (see below) |
-| `rosters.json`, `queries.json`, `nudges-seen.json`, `cache/` | What the pipeline learns and caches |
+| `cache/uploads.json`, `nudges-seen.json` | What the pipeline caches |
 
 ## Setup (Windows)
 
@@ -80,13 +75,7 @@ Every day at about 5am Denver time, the **Refresh feed** GitHub Action runs `scr
 
 Treat these like passwords: anyone with the address can read that calendar. If one leaks, use **Reset** on the same settings page.
 
-### 3. Anthropic API key → `ANTHROPIC_API_KEY` (only if you switch to the paid API judge)
-
-1. Go to https://console.anthropic.com and sign in.
-2. Add a payment method or credits under **Billing**. Set a monthly spend limit there too (e.g. $20).
-3. Go to **API keys → Create key** and copy it.
-
-### 4. Add the secrets
+### 3. Add the secrets
 
 In PowerShell, run each command and paste the value when asked. Input is hidden.
 
@@ -98,42 +87,23 @@ Or use the website: repo **Settings → Secrets and variables → Actions → Ne
 
 **Pages** is already on (**Settings → Pages → Deploy from a branch → main / root**).
 
-### 5. Install the app
+### 4. Install the app
 
 - **iPhone:** open the site in Safari, tap **Share → Add to Home Screen → Add**.
 - **Brave on Windows:** open the site, then click the install icon at the right end of the address bar, or **Menu → Install Feed** (sometimes under **Save, share and cast**).
 
-### 6. Optional: watch history
+### 5. Watch history
 
 So nothing I've already seen gets picked:
 
 1. Go to https://takeout.google.com and click **Deselect all**. Tick **YouTube and YouTube Music**.
 2. Under **All YouTube data included**, keep only **history**. Under **Multiple formats**, set History to **JSON**.
 3. Export, unzip, and copy `watch-history.json` into `history/`. It's gitignored and never committed.
-4. Run `npm run import-history`. The first time, it creates a private key in `.local/history-salt` and prints a command to save it as the `HISTORY_SALT` secret.
+4. Run `npm run import-history`. If there's no key yet, it creates one in `.local/history-salt` and prints a command to save it as the `HISTORY_SALT` secret.
 5. Commit `history/watched-hashes.json`. Re-export every few months and repeat steps 3–5.
 
-The repo is public, so the raw history never goes in it. Only keyed hashes do, and they can't be checked against video IDs without the secret.
-
-## Judges
-
-Set `judge.mode` in `config.mjs`.
-
-- **`rules` (default, free):** no AI. Tune it in `rules.json`:
-  - Add a word to a thread's `block` list when junk gets through.
-  - Add to `boost` when good videos are missed.
-  - Raise `threshold` to get fewer, safer picks.
-  - Add a channel name to `blockChannels` to never see it again.
-
-  New seed channels in `threads.json` are looked up automatically on the next daily run. Threads with `"priority": 2` come first in each round of the feed.
-
-  To see what it would pick from the cached back catalogs without using any API quota, run `node scripts/test/rules-preview.mjs`.
-- **`api`:** Claude judges each video against the want/avoid text and writes the "why" lines. It's much better at taste (spotting filler, AI-voiceover channels, old-product reviews) and costs about $0.35–0.75 a day on `claude-opus-5-5`, or about $0.01–0.02 on `claude-haiku-5-5`. It needs `ANTHROPIC_API_KEY`.
-- **`offline`:** like `api`, but a scheduled Claude Code routine does the judging on a Claude plan, with no API bill. See [OFFLINE_JUDGE.md](OFFLINE_JUDGE.md).
+The repo is public, so the raw history never goes in it. Only keyed hashes do, and they can't be checked against video IDs without the secret. While `HISTORY_SALT` isn't set, the feed plays safe and only uses videos uploaded after the export.
 
 ## Later (not built yet)
 
-- 👍 / 👎 and "less like this" on each pick, and muting a thread (this would help the rules judge most)
-- Auto-pausing a thread for two weeks after several thumbs-downs in a row
-- Course threads: an ordered path, one step a day
 - Syncing watch time across devices (it's per-device for now)

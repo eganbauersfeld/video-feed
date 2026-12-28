@@ -24,7 +24,28 @@
     watched: `watch:${today}`,      // seconds actually played today
     played: `played:${today}`,      // video ids started today
     finishing: `finishing:${today}`, // the video allowed to finish after the budget ran out
+    hidden: `hidden:${today}`,      // channels hidden today; channels.json makes it permanent
   });
+
+  // Videos played or marked "Seen it" on this device. (The daily build never repeats a served video anyway.)
+  const seenIds = () => new Set(store.get("seen", []));
+  function markSeen(id) {
+    const ids = seenIds();
+    if (ids.has(id)) return;
+    store.set("seen", [...ids, id].slice(-500));
+  }
+  // What's left to show: drops hidden channels and seen videos, but keeps ones started today so you can finish them.
+  function visiblePicks() {
+    const seen = seenIds();
+    const played = new Set(store.get(k().played, []));
+    const hidden = new Set(store.get(k().hidden, []));
+    return (feed?.picks || []).filter((p) => !hidden.has(p.channelId) && (!seen.has(p.videoId) || played.has(p.videoId)));
+  }
+  const REPO = "https://github.com/eganbauersfeld/video-feed";
+  const hideUrl = (p) => `${REPO}/issues/new?${new URLSearchParams({
+    title: `hide-channel ${p.channelId}`,
+    body: `Remove ${p.channel} from my feed. Submit this issue to confirm; it closes itself.`,
+  })}`;
 
   const watchedSec = () => store.get(k().watched, 0);
   const chosenMin = () => store.get(k().budget, null);
@@ -119,11 +140,13 @@
     note.hidden = true;
     if (!feed) { note.hidden = false; note.textContent = "Couldn't load today's feed. Check your connection."; return; }
     if (feed.date !== today) { note.hidden = false; note.textContent = "These are yesterday's picks. Today's arrive around 5am."; }
-    if (!feed.picks?.length) { note.hidden = false; note.textContent = "Nothing strong today. That's the point. Picks refresh around 5am."; return; }
+    if (!feed.picks?.length) { note.hidden = false; note.textContent = "Nothing unseen today. Picks refresh around 5am."; return; }
+    const picks = visiblePicks();
+    if (!picks.length) { note.hidden = false; note.textContent = "That's everything for today. New picks arrive around 5am."; return; }
 
     const played = new Set(store.get(k().played, []));
     const leftSec = budgetSec() - watchedSec();
-    for (const p of feed.picks) {
+    for (const p of picks) {
       const li = document.createElement("li");
       const card = document.createElement("button");
       card.type = "button";
@@ -134,13 +157,14 @@
         <div class="body"><div class="thread"></div><h2 class="title"></h2><p class="channel"></p><p class="why"></p></div>`;
       card.querySelector("img").src = `https://i.ytimg.com/vi/${encodeURIComponent(p.videoId)}/hqdefault.jpg`;
       card.querySelector(".dur").textContent = fmtDur(p.seconds);
-      card.querySelector(".thread").textContent = p.thread;
+      if (p.thread) card.querySelector(".thread").textContent = p.thread;
+      else card.querySelector(".thread").remove();
       card.querySelector(".title").textContent = p.title;
       card.querySelector(".channel").textContent = p.older ? `${p.channel} · from the archive` : p.channel;
       card.querySelector(".why").textContent = p.why;
       if (played.has(p.videoId)) {
         const tag = document.createElement("span");
-        tag.className = "played"; tag.textContent = "Started";
+        tag.className = "played"; tag.textContent = "Seen";
         card.querySelector(".thumb").append(tag);
       }
       if (!locked && p.seconds > leftSec + 30) {
@@ -151,6 +175,35 @@
       }
       card.addEventListener("click", () => { location.hash = `#/watch/${p.videoId}`; });
       li.append(card);
+      if (!locked) {
+        const actions = document.createElement("div");
+        actions.className = "actions";
+        const seenBtn = document.createElement("button");
+        seenBtn.type = "button";
+        seenBtn.textContent = "Seen it";
+        seenBtn.setAttribute("aria-label", `Seen it: ${p.title}`);
+        seenBtn.addEventListener("click", () => {
+          markSeen(p.videoId);
+          store.set(k().played, store.get(k().played, []).filter((id) => id !== p.videoId));
+          renderFeed();
+        });
+        actions.append(seenBtn);
+        if (p.channelId) {
+          // Opens a prefilled GitHub issue; submitting it removes the channel from channels.json.
+          const hide = document.createElement("a");
+          hide.href = hideUrl(p);
+          hide.target = "_blank";
+          hide.rel = "noopener";
+          hide.textContent = "Hide this channel";
+          hide.setAttribute("aria-label", `Hide this channel: ${p.channel}`);
+          hide.addEventListener("click", () => {
+            store.set(k().hidden, [...store.get(k().hidden, []), p.channelId]);
+            setTimeout(renderFeed, 0); // after the link has opened
+          });
+          actions.append(hide);
+        }
+        li.append(actions);
+      }
       list.append(li);
     }
   }
@@ -215,6 +268,7 @@
       startTicking();
       const played = new Set(store.get(k().played, []));
       if (!played.has(currentId)) { played.add(currentId); store.set(k().played, [...played]); }
+      markSeen(currentId);
     } else if (e.data === S.PAUSED) {
       stopTicking();
       showCover("Paused", "Resume", () => player.playVideo());
@@ -237,7 +291,7 @@
     $("feed-view").hidden = true;
     $("watch-view").hidden = false;
     window.scrollTo(0, 0);
-    $("w-thread").textContent = pick.thread;
+    $("w-thread").textContent = pick.thread || "";
     $("w-title").textContent = pick.title;
     $("w-channel").textContent = pick.channel;
     $("w-why").textContent = pick.why;

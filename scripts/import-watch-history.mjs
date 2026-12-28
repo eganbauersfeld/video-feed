@@ -13,10 +13,12 @@ const file = process.argv[2] || "history/watch-history.json";
 const text = await readFile(file, "utf8");
 
 const ids = new Set();
+let through = null; // newest watch in the export
 if (file.endsWith(".json")) {
   for (const item of JSON.parse(text)) {
     const m = item.titleUrl?.match(/[?&]v=([\w-]{11})/);
     if (m) ids.add(m[1]);
+    if (item.time && (!through || item.time > through)) through = item.time;
   }
 } else {
   for (const m of text.matchAll(/watch\?v=([\w-]{11})/g)) ids.add(m[1]);
@@ -35,12 +37,11 @@ if (!salt) {
   }
 }
 
-const existing = await readJson("history/watched-hashes.json", { hashes: [] });
-const all = new Set(existing.hashes);
-for (const id of ids) all.add(hashId(salt, id));
-await writeJson("history/watched-hashes.json", { updated: new Date().toISOString().slice(0, 10), hashes: [...all].sort() }, { compact: true });
+// Each export is the full history, so this replaces the old file.
+const hashes = [...ids].map((id) => hashId(salt, id)).sort();
+await writeJson("history/watched-hashes.json", { through, check: hashId(salt, "check"), hashes }, { compact: true });
 
-console.log(`Read ${ids.size} watched videos; ${all.size} hashes total in history/watched-hashes.json.`);
+console.log(`Hashed ${hashes.length} watched videos into history/watched-hashes.json.`);
 if (created) {
   console.log("Created a new key in .local/history-salt. Add it as a repo secret once:");
   console.log("  gh secret set HISTORY_SALT < .local/history-salt");

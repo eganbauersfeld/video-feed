@@ -19,6 +19,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -27,15 +29,12 @@ jobs:
       - run: node scripts/build.mjs
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GCAL_ICS_URL: ${{ secrets.GCAL_ICS_URL }}
           HISTORY_SALT: ${{ secrets.HISTORY_SALT }}
       - name: Commit today's feed
         run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
-          for f in channels.json feed.json seen.json channel-log.json rosters.json queries.json nudges-seen.json candidates.json cache; do
-            if [ -e "$f" ]; then git add "$f"; fi
-          done
+          git add feed.json seen.json nudges-seen.json cache
           git diff --cached --quiet || git commit -m "Feed for $(TZ=America/Denver date +%F)"
           git push

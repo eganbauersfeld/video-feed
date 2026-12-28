@@ -49,3 +49,16 @@ export function pickNudge(nudges, seen, ctx, cfg, rand = Math.random) {
   seen.cycle.push(pick.id);
   return pick;
 }
+
+// The three wordings shown on the page (normal, 80% used, out of time).
+export function nudgeLines(n, warnMinutesLeft, weather, today = "") {
+  const t = n.text.replace(/[.!?]$/, "");
+  const lower = t[0].toLowerCase() + t.slice(1);
+  const pick = (arr) => arr[[...today].reduce((a, ch) => a + ch.charCodeAt(0), n.id.length) % arr.length];
+  const sky = weather && n.tags.includes("good-weather") ? `It's ${weather.high}° and ${weather.condition}. ` : "";
+  return {
+    normal: sky + pick([`${t}?`, `Idea for today: ${lower}.`, `Instead of another video: ${lower}.`]),
+    warn: `${warnMinutesLeft} min left. ` + pick([`${t} after this one?`, `Then ${lower}.`, `After this, ${lower}?`]),
+    done: sky + pick([`${t}.`, `That's today's videos. ${t}.`, `Screen's done for today. ${t}.`]),
+  };
+}

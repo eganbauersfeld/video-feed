@@ -1,13 +1,16 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { createServer } from "node:http";
 import cfg from "../../config.mjs";
 import { budgetFor, dayTypeFor } from "../lib/budget.mjs";
 import { zonedTime, localDate } from "../lib/time.mjs";
 import { pickNudge, eligible, targetSlot } from "../lib/nudges.mjs";
-import { chooseQueries } from "../lib/gather.mjs";
-import { cleanPicks } from "../lib/judge.mjs";
+import { checkChannels, formatChannels } from "../lib/channels.mjs";
+import { refreshUploads, eligible as eligibleVideo } from "../lib/uploads.mjs";
+import { selectPicks, toFeedPick } from "../lib/select.mjs";
+import { seenChecker, hashId } from "../lib/history.mjs";
+import { QuotaExceeded } from "../lib/youtube.mjs";
 import { bookedToday } from "../lib/calendar.mjs";
 
 test("day types", () => {
@@ -68,28 +71,6 @@ test("nudge slot from biggest free gap", () => {
   const start = zonedTime("2026-11-25", 13, "America/Denver").getTime();
   assert.equal(targetSlot({ gaps: [{ start, minutes: 180 }], dayType: "normal", tz: "America/Denver" }).slot, "afternoon");
   assert.equal(targetSlot({ gaps: [], dayType: "busy", tz: "America/Denver" }).slot, "night");
-});
-
-test("queries rotate and respect cooldown", () => {
-  const t = { id: "x", seedSearches: ["q1", "q2", "q3", "q4", "q5", "q6", "q7", "q8"] };
-  const qs = {};
-  const days = ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"];
-  const log = days.map((d) => chooseQueries(t, qs, d, cfg).map((c) => c.key));
-  const lastSeen = {};
-  days.forEach((d, i) => log[i].forEach((k) => {
-    if (lastSeen[k] !== undefined) assert.ok(i - lastSeen[k] >= 5, `${k} repeated after ${i - lastSeen[k]} days`);
-    lastSeen[k] = i;
-  }));
-  assert.equal(log[0].length, 3);
-});
-
-test("cleanPicks drops unknown ids, low scores, dupes, and caps perDay", () => {
-  const cands = [{ videoId: "a" }, { videoId: "b" }, { videoId: "c" }];
-  const out = cleanPicks([
-    { videoId: "zz", score: 9, why: "" }, { videoId: "a", score: 6, why: "" },
-    { videoId: "b", score: 8, why: "" }, { videoId: "b", score: 9, why: "" }, { videoId: "c", score: 9, why: "" },
-  ], cands, 1);
-  assert.deepEqual(out.map((p) => p.videoId), ["c"]);
 });
 
 test("calendar: hours, overlaps, recurring, all-day and free events", async () => {
@@ -163,44 +144,109 @@ END:VCALENDAR`;
   }
 });
 
-import { judgeWithRules } from "../lib/rules-judge.mjs";
+// ---------- Channels, uploads, picks ----------
+const NOW = Date.parse("2026-12-28T12:00:00Z");
+const ago = (days) => new Date(NOW - days * 86400e3).toISOString();
+const chan = (n) => ({ name: `C${n}`, id: "UC" + String(n).padStart(22, "0") });
+const vid = (published, views = 100) => ({ title: "t", published, seconds: 600, views });
+const never = () => false;
 
-test("rules judge: topic, blocks, trust, seedOnly, one per channel", () => {
-  const threads = [
-    { id: "a", name: "A", perDay: 2 },
-    { id: "b", name: "B", perDay: 1 },
-  ];
-  const rules = {
-    threshold: 3.5, globalBlock: ["reaction"], clickbait: ["insane"],
-    threads: { a: { boost: ["cabin"], block: ["tips"] }, b: { seedOnly: true, minRatio: 1.5, boost: [] } },
-  };
-  const v = (videoId, title, channelId, ratio, description = "") =>
-    ({ videoId, title, channelId, channel: channelId, ratio, seconds: 600, source: "search", description });
-  const candidates = {
-    a: [
-      v("onTopic", "Building a cabin alone", "stranger1", 2),
-      v("offTopic", "My morning routine", "stranger2", 5),
-      v("blocked", "Cabin reaction video", "stranger3", 5),
-      v("tips", "10 cabin tips", "stranger4", 5),
-      v("seedLinkOnly", "Journaling ideas", "seed", 5, "My cabin kit: https://amzn.to/x"),
-      v("sameChannel", "Another cabin build", "stranger1", 3),
-    ],
-    b: [v("notSeed", "Big video", "other", 5), v("seedLow", "Filler", "seedB", 1.1), v("seedHit", "Standout", "seedB", 4)],
-  };
-  const { picks } = judgeWithRules({
-    threads, candidates, rules, seedIds: { a: ["seed"], b: ["seedB"] }, rosters: {}, today: "2026-11-25",
-  });
-  assert.equal(picks.a.length, 1); // one per channel: only the best stranger1 video
-  assert.ok(["onTopic", "sameChannel"].includes(picks.a[0].videoId));
-  assert.deepEqual(picks.b.map((p) => p.videoId), ["seedHit"]);
+test("channels.json is valid and round-trips", () => {
+  const text = readFileSync("channels.json", "utf8");
+  assert.equal(formatChannels(checkChannels(JSON.parse(text))), text);
+  assert.throws(() => checkChannels([{ name: "x", id: "@handle" }]));
+  assert.throws(() => checkChannels([chan(1), chan(1)]));
 });
 
-import { channelFatigue } from "../lib/rules-judge.mjs";
-test("rotation: cooldown, window cap and fatigue count", () => {
-  const log = { A: ["2026-12-10"], B: ["2026-12-01", "2026-12-04"], C: ["2026-11-25", "2026-11-28", "2026-12-02"] };
-  const rot = { cooldownDays: 4, windowDays: 14, maxPerWindow: 3 };
-  assert.equal(channelFatigue(log, "A", "2026-12-12", rot).blocked, true);
-  assert.deepEqual(channelFatigue(log, "B", "2026-12-12", rot), { blocked: false, recent: 2 });
-  assert.equal(channelFatigue(log, "C", "2026-12-12", rot).blocked, false);
-  assert.deepEqual(channelFatigue(log, "Z", "2026-12-12", rot), { blocked: false, recent: 0 });
+test("hard filters: Shorts, live, premieres, unplayable", () => {
+  const v = (o = {}) => ({
+    snippet: { title: "A video", description: "", liveBroadcastContent: "none", ...o.snippet },
+    contentDetails: { duration: o.duration || "PT10M" }, status: { embeddable: true, privacyStatus: "public", ...o.status },
+    ...(o.live ? { liveStreamingDetails: {} } : {}),
+  });
+  assert.equal(eligibleVideo(v(), cfg), true);
+  assert.equal(eligibleVideo(v({ duration: "PT3M1S" }), cfg), true);
+  assert.equal(eligibleVideo(v({ duration: "PT3M" }), cfg), false);
+  assert.equal(eligibleVideo(v({ snippet: { title: "wow #shorts" } }), cfg), false);
+  assert.equal(eligibleVideo(v({ live: true }), cfg), false);
+  assert.equal(eligibleVideo(v({ snippet: { liveBroadcastContent: "upcoming" } }), cfg), false);
+  assert.equal(eligibleVideo(v({ status: { embeddable: false } }), cfg), false);
+});
+
+test("picks: new first and newest first, max 2 per channel, then back catalog above median", () => {
+  const channels = [1, 2, 3].map(chan);
+  const [a, b, c] = channels.map((x) => x.id);
+  const cache = {
+    [a]: { videos: { a1: vid(ago(1)), a2: vid(ago(3)), a3: vid(ago(4)), aOld: vid(ago(400), 9999) } },
+    [b]: { videos: { b1: vid(ago(2)), bHit: vid(ago(500), 900), bMeh: vid(ago(600), 50) } },
+    [c]: { videos: { cSeen: vid(ago(1)), cHit: vid(ago(500), 900), cMeh: vid(ago(600), 50), cMeh2: vid(ago(700), 60) } },
+    UCnotlisted: { videos: { zz: vid(ago(0)) } },
+  };
+  const picks = selectPicks({ channels, cache, isSeen: (v) => v.videoId === "cSeen", now: NOW, cfg });
+  const ids = picks.map((p) => p.videoId);
+  assert.deepEqual(ids.slice(0, 3), ["a1", "b1", "a2"]);
+  assert.deepEqual(ids.slice(3, 5).sort(), ["bHit", "cHit"]);
+  assert.equal(ids.length, 6); // cMeh or cMeh2 fills C3's second slot
+  for (const x of channels) assert.ok(picks.filter((p) => p.channel.id === x.id).length <= 2);
+  assert.equal(toFeedPick(picks[0], NOW).thread, null);
+  assert.equal(toFeedPick(picks[0], NOW).why, "New, 1 day ago");
+});
+
+test("picks stop at picksPerDay", () => {
+  const channels = Array.from({ length: 20 }, (_, i) => chan(i));
+  const cache = Object.fromEntries(channels.map((c, i) => [c.id, { videos: { ["v" + i]: vid(ago(i / 10)) } }]));
+  assert.equal(selectPicks({ channels, cache, isSeen: never, now: NOW, cfg }).length, cfg.feed.picksPerDay);
+});
+
+test("seen: served, watched (hashed), and the no-key fallback", () => {
+  const hashed = { through: "2026-11-25T18:00:00Z", check: hashId("k", "check"), hashes: [hashId("k", "watched")] };
+  const v = (videoId, published = "2020-01-01T00:00:00Z") => ({ videoId, published });
+  const withKey = seenChecker({ seen: { served: "2026-12-01" }, hashed, salt: "k" });
+  assert.deepEqual(["served", "watched", "other"].map((id) => withKey(v(id))), [true, true, false]);
+  assert.equal(seenChecker({ seen: {}, hashed, salt: "typo" })(v("watched")), true);
+  const noKey = seenChecker({ seen: {}, hashed });
+  assert.equal(noKey(v("other")), true); // could have been watched, so never shown
+  assert.equal(noKey(v("other", "2026-12-01T00:00:00Z")), false);
+});
+
+// Fake channel with n uploads, one a day, newest first.
+function fakeYT(n, cap) {
+  let used = 0;
+  const spend = () => { if (used + 1 > cap) throw new QuotaExceeded("cap"); used++; };
+  return {
+    get used() { return used; }, remaining: () => cap - used,
+    async uploads(id, token) {
+      spend();
+      const at = +(token || 0);
+      const items = [];
+      for (let i = at; i < Math.min(n, at + 50); i++) items.push({ contentDetails: { videoId: `${id.slice(-1)}-${i}`, videoPublishedAt: ago(i) } });
+      return { items, nextPageToken: at + 50 < n ? String(at + 50) : undefined };
+    },
+    async videos(ids) {
+      const out = [];
+      for (let i = 0; i < ids.length; i += 50) {
+        spend();
+        for (const id of ids.slice(i, i + 50)) out.push({ id, snippet: { title: id, publishedAt: ago(+id.split("-")[1]) }, contentDetails: { duration: "PT5M" }, statistics: { viewCount: "5" } });
+      }
+      return out;
+    },
+  };
+}
+
+test("uploads: back catalog fetched once within the cap, resumes, drops removed channels", async () => {
+  const channels = [chan(1), chan(2)];
+  const cache = { UCgone: { videos: {} } };
+  const run = (yt) => refreshUploads({ yt, cfg, channels, cache, now: NOW, log: () => {} });
+  const count = () => Object.values(cache).reduce((n, c) => n + Object.keys(c.videos).length, 0);
+  const first = fakeYT(230, 12);
+  await run(first);
+  assert.ok(first.used <= 12);
+  assert.equal("UCgone" in cache, false);
+  assert.ok(count() > 100 && count() < 460);
+  await run(fakeYT(230, 100));
+  assert.equal(count(), 460);
+  assert.ok(Object.values(cache).every((c) => c.done));
+  const daily = fakeYT(230, 100);
+  await run(daily);
+  assert.equal(daily.used, 4); // 1 page per channel + 100 videos in 2 batches
 });

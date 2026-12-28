@@ -1,0 +1,43 @@
+# The feed's "Hide this channel" button opens a prefilled issue. Submitting it runs this.
+name: Hide channel
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
+jobs:
+  hide:
+    # The repo is public, so only the owner's own issues count.
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'hide-channel ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/hide-channel.mjs
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+      - name: Commit
+        run: |
+          git config user.name "feed-bot"
+          git config user.email "feed-bot@users.noreply.github.com"
+          git add channels.json feed.json
+          git diff --cached --quiet || git commit -m "Hide a channel (#${{ github.event.issue.number }})"
+          git push
+      - name: Close the issue
+        run: gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
