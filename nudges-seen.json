@@ -131,6 +131,10 @@
     {
       "id": "read-chapter",
       "date": "2026-12-28"
+    },
+    {
+      "id": "thank-you-note",
+      "date": "2026-12-29"
     }
   ],
   "cycle": [
@@ -166,6 +170,7 @@
     "clean-room",
     "photo-cleanup",
     "plan-tomorrow",
-    "read-chapter"
+    "read-chapter",
+    "thank-you-note"
   ]
 }

@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T22:13:14.908Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T19:47:09.533Z",
   "dayType": "normal",
   "eventCount": null,
   "budgetMinutes": 30,
   "weather": {
     "location": "boulder",
     "label": "Boulder, CO",
-    "high": 46,
-    "low": 23,
+    "high": 48,
+    "low": 26,
     "condition": "cloudy",
     "precipChance": 0,
     "goodWeather": true,
@@ -16,146 +16,146 @@
     "clearNight": false
   },
   "nudge": {
-    "id": "read-chapter",
-    "minutes": 30,
+    "id": "thank-you-note",
+    "minutes": 15,
     "lines": {
-      "normal": "Instead of another video: read one chapter of a book.",
-      "warn": "6 min left. After this, read one chapter of a book?",
-      "done": "Screen's done for today. Read one chapter of a book."
+      "normal": "Instead of another video: write a thank-you to a mentor or professor.",
+      "warn": "6 min left. After this, write a thank-you to a mentor or professor?",
+      "done": "Screen's done for today. Write a thank-you to a mentor or professor."
     }
   },
   "picks": [
     {
-      "videoId": "7C_1lYnSCUU",
-      "title": "STORROR AWARDS 2026",
-      "channel": "STORROR",
-      "channelId": "UCdPui8EYr_sX6q1xNXCRPXg",
+      "videoId": "VLYpxBRsVGo",
+      "title": "Testing Inflatable Kayak In Big Waves",
+      "channel": "Sickos",
+      "channelId": "UCo3jL24p7R40vAD0TvZtTTA",
       "thread": null,
-      "seconds": 1456,
-      "published": "2026-12-28T17:00:34Z",
+      "seconds": 2600,
+      "published": "2026-12-10T18:51:01Z",
       "older": false,
-      "why": "New in the last day"
+      "why": "New, 19 days ago"
     },
     {
-      "videoId": "3Guz8oU52rY",
-      "title": "I Investigated the Teen Peptide Epidemic...",
-      "channel": "Jesse James West",
-      "channelId": "UCEjIjshJ8bvvCkGNk0pkYcA",
-      "thread": "Big creators",
-      "seconds": 1528,
-      "published": "2026-12-28T17:00:07Z",
-      "older": false,
-      "why": "New in the last day"
-    },
-    {
-      "videoId": "dLflwvcjefM",
-      "title": "I Rode a Mini Motorbike on the World's Deadliest Road",
-      "channel": "Zac Alsop",
-      "channelId": "UCcjx6m03fZwtRBFn1Cf7kKQ",
+      "videoId": "9tBMICXRA3M",
+      "title": "Lamps are Boring, so i built this.",
+      "channel": "Make With Miles",
+      "channelId": "UCQJQB-ij7HNYKCyNdi0Y--Q",
       "thread": null,
-      "seconds": 3872,
-      "published": "2026-12-28T13:00:27Z",
+      "seconds": 1355,
+      "published": "2026-12-10T14:38:27Z",
       "older": false,
-      "why": "New in the last day"
+      "why": "New, 19 days ago"
     },
     {
-      "videoId": "mcLOZrgNmsw",
-      "title": "The Shipwreck No One Could Find",
-      "channel": "Cleo Abram",
-      "channelId": "UC415bOPUcGSamy543abLmRA",
-      "thread": "Science & math aha",
-      "seconds": 695,
-      "published": "2026-12-28T12:45:14Z",
+      "videoId": "QGIY1frbVik",
+      "title": "Why the Internet is Dying.",
+      "channel": "Mrwhosetheboss",
+      "channelId": "UCMiJRAwDNSNzuYeN2uWa0pA",
+      "thread": "Tech",
+      "seconds": 1485,
+      "published": "2026-12-10T11:22:37Z",
       "older": false,
-      "why": "New in the last day"
+      "why": "New, 19 days ago"
     },
     {
-      "videoId": "hUYP14z7zOQ",
-      "title": "I Recreated Video Games in Real Life",
-      "channel": "MrBeast",
-      "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
-      "thread": "Big creators",
-      "seconds": 1386,
-      "published": "2026-12-16T17:00:07Z",
+      "videoId": "131Vc_cucz0",
+      "title": "Young Family’s Small Madrid Apartment With a Clever Flexible Layout, 60sqm/646sqft",
+      "channel": "Never Too Small",
+      "channelId": "UC_zQ777U6YTyatP3P1wi3xw",
+      "thread": "Beautiful design & making",
+      "seconds": 714,
+      "published": "2026-12-10T05:02:24Z",
       "older": false,
-      "why": "New, 12 days ago"
+      "why": "New, 19 days ago"
     },
     {
-      "videoId": "Dcfc4CezDy0",
-      "title": "Very Normal Video",
-      "channel": "Michael Reeves",
-      "channelId": "UCtHaxi4GTYDpJgMSGy7AeSw",
+      "videoId": "4julfgclFsg",
+      "title": "I Designed Something Too Complex… Then I Had to Build 10",
+      "channel": "Studio Flow",
+      "channelId": "UC9dIabKnlWdspHH0BlJc3Vw",
+      "thread": "Beautiful design & making",
+      "seconds": 2460,
+      "published": "2026-12-09T04:01:43Z",
+      "older": false,
+      "why": "New, 20 days ago"
+    },
+    {
+      "videoId": "Usf2ezbgUa8",
+      "title": "A HECTIC Day In The Vookum Watch Store",
+      "channel": "Vookum",
+      "channelId": "UCkSjEY0XyPdPouTs_YqOoQA",
+      "thread": "Watch dealing",
+      "seconds": 1690,
+      "published": "2026-12-08T23:00:25Z",
+      "older": false,
+      "why": "New, 20 days ago"
+    },
+    {
+      "videoId": "Om5BiG1LgKI",
+      "title": "I went back to my old job to tear down their new 3D printer",
+      "channel": "Stuff Made Here",
+      "channelId": "UCj1VqrHhDte54oLgPG4xpuQ",
       "thread": "Clever builds",
-      "seconds": 2466,
-      "published": "2026-12-16T15:38:07Z",
+      "seconds": 3223,
+      "published": "2026-12-08T22:10:59Z",
       "older": false,
-      "why": "New, 12 days ago"
+      "why": "New, 20 days ago"
     },
     {
-      "videoId": "eIIm2M3Vwl8",
-      "title": "I Bought a Polaris Slingshot just to destroy it.",
+      "videoId": "YvgyONZSLn8",
+      "title": "WhistlinDiesel's $16M ATV Collection is INSANE",
       "channel": "WhistlinDiesel1000",
       "channelId": "UCxaW7zwRupQmHvRTVpi10PA",
       "thread": null,
-      "seconds": 1897,
-      "published": "2026-12-15T22:42:38Z",
+      "seconds": 880,
+      "published": "2026-12-08T01:28:04Z",
       "older": false,
-      "why": "New, 12 days ago"
+      "why": "New, 21 days ago"
     },
     {
-      "videoId": "8Au9r2__H4E",
-      "title": "$3,000,000 For ONE Watch??",
-      "channel": "Vookum",
-      "channelId": "UCkSjEY0XyPdPouTs_YqOoQA",
-      "thread": "Watch dealing",
-      "seconds": 992,
-      "published": "2026-12-14T23:30:06Z",
+      "videoId": "e3_CjcxJDH0",
+      "title": "What happens when PARKOUR meets CLIFF DIVING?",
+      "channel": "STORROR",
+      "channelId": "UCdPui8EYr_sX6q1xNXCRPXg",
+      "thread": null,
+      "seconds": 700,
+      "published": "2026-12-07T17:00:02Z",
       "older": false,
-      "why": "New, 13 days ago"
+      "why": "New, 22 days ago"
     },
     {
-      "videoId": "mX8-5LKAWfc",
-      "title": "I made a desk you will never be bored at...",
-      "channel": "Man Made",
-      "channelId": "UCSNgS5ZY7JudYXoK6N3dqFA",
-      "thread": "Beautiful design & making",
-      "seconds": 2945,
-      "published": "2026-12-14T18:00:13Z",
+      "videoId": "A_5xGnBny0k",
+      "title": "Stealth is so much weirder than I thought...",
+      "channel": "Veritasium",
+      "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "thread": "Science & math aha",
+      "seconds": 2248,
+      "published": "2026-12-07T16:43:48Z",
       "older": false,
-      "why": "New, 14 days ago"
+      "why": "New, 22 days ago"
     },
     {
-      "videoId": "vcbt69-zibM",
-      "title": "Inside America’s Most Expensive University Gyms! ($110,000/Year)",
-      "channel": "Jesse James West",
-      "channelId": "UCEjIjshJ8bvvCkGNk0pkYcA",
-      "thread": "Big creators",
-      "seconds": 2178,
-      "published": "2026-12-13T16:59:35Z",
+      "videoId": "m4sSThxGQL4",
+      "title": "Is Motorola... Back?",
+      "channel": "MKBHD",
+      "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+      "thread": "Tech",
+      "seconds": 917,
+      "published": "2026-12-06T20:48:09Z",
       "older": false,
-      "why": "New, 15 days ago"
+      "why": "New, 22 days ago"
     },
     {
-      "videoId": "ARcZhncbsxo",
-      "title": "Every Type of Jacket Explained",
+      "videoId": "dwErtuGPXTE",
+      "title": "61 Simple Things Everyone Should Have in Their Home",
       "channel": "Speeed",
       "channelId": "UC_mmaVYaFmlfdxuKb6U69Yw",
       "thread": null,
-      "seconds": 1589,
-      "published": "2026-12-12T21:15:28Z",
+      "seconds": 1080,
+      "published": "2026-12-05T21:00:20Z",
       "older": false,
-      "why": "New, 16 days ago"
-    },
-    {
-      "videoId": "ErNJg_vCrBs",
-      "title": "They Thought This Richard Mille Was ONLY $115,000...",
-      "channel": "Vookum",
-      "channelId": "UCkSjEY0XyPdPouTs_YqOoQA",
-      "thread": "Watch dealing",
-      "seconds": 1796,
-      "published": "2026-12-10T23:30:09Z",
-      "older": false,
-      "why": "New, 17 days ago"
+      "why": "New, 23 days ago"
     }
   ]
 }
