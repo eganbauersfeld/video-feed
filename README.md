@@ -47,7 +47,7 @@ Edit `channels.json`: one line per channel with `name`, `id` and an optional `la
 
 ### Phone and computer stats
 
-The bottom of the page shows time watched today and over the last 7 days, split into phone and computer. Computer time includes YouTube itself, from the [YouTube Wait](https://github.com/eganbauersfeld/youtube-wait) extension. Phone time is Feed only. It doesn't change the daily limit.
+The bottom of the page shows time watched today and over the last 7 days, split into phone and computer. Computer time includes YouTube itself, from the [YouTube Wait](https://github.com/eganbauersfeld/youtube-wait) extension. Phone time is Feed only. It doesn't change the daily limit. The same numbers pop up once on each device the first time you open Feed each day, and again when the day's total reaches 1h 30m.
 
 The numbers are shared through `stats-api/`, a small Vercel function with a private store. It holds a random device ID, phone or computer, and seconds per date, and nothing about what was watched. Each device needs the sync code (`https://.../api/stats#code`) pasted in once. To deploy your own, create a Vercel project from `stats-api/`, connect a private Blob store, and set `STATS_CODE` to a long random string.
 

@@ -241,6 +241,10 @@
     if (before < 1 && fraction() >= 1 && currentId) store.set(k().finishing, currentId);
     renderMeter();
     window.FeedStats.sync(300);
+    // 1h 30m across phone and computer: pause and show the stats card.
+    if (window.FeedStats.maybeCard(today)) {
+      try { if (document.fullscreenElement) document.exitFullscreen(); player.pauseVideo(); } catch {}
+    }
     // End-screen guard: block clicks during the last 20 seconds.
     try {
       const left = player.getDuration() - player.getCurrentTime();
@@ -359,11 +363,15 @@
     showNudge = nudgeAllowed();
     route();
     renderFeed();
+    if (feed) window.FeedStats.maybeCard(today);
     window.FeedStats.sync(20);
   }
 
   window.addEventListener("hashchange", route);
-  window.addEventListener("feedstats", () => window.FeedStats.render($("stats"), today));
+  window.addEventListener("feedstats", () => {
+    window.FeedStats.render($("stats"), today);
+    if (feed && $("watch-view").hidden) window.FeedStats.maybeCard(today);
+  });
   document.addEventListener("visibilitychange", () => { if (!document.hidden && $("watch-view").hidden) load(); });
   load();
 

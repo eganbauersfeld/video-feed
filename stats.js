@@ -54,8 +54,8 @@
   };
 
   function totals(date) {
-    const link = get("sync", null);
-    const devices = { ...get("syncDevices", {}), [link.id]: { kind, days: ownDays() } };
+    const link = get("sync", null); // not connected: just this device
+    const devices = { ...(link ? get("syncDevices", {}) : {}), [link ? link.id : "own"]: { kind, days: ownDays() } };
     const t = { phone: 0, computer: 0 };
     for (const d of Object.values(devices)) t[d.kind] += d.days[date] || 0;
     return t;
@@ -98,9 +98,16 @@
       return;
     }
 
-    const now = totals(today);
+    summary(box, today, today, "Total today");
+    if (status) box.append(el("p", { textContent: status }));
+    box.append(el("button", { type: "button", className: "link", textContent: "Disconnect this device", onclick: () => { localStorage.removeItem("sync"); localStorage.removeItem("syncDevices"); status = ""; render(box, today); } }));
+  }
+
+  // One day's split, then a chart of the 7 days up to today.
+  function summary(box, today, day, totalLabel) {
+    const now = totals(day);
     const part = (cls, name, s) => el("div", {}, el("dt", {}, ...(cls ? [el("span", { className: `key ${cls}` })] : []), name), el("dd", { textContent: fmt(s) }));
-    box.append(el("dl", { className: "split" }, part("phone", "Phone", now.phone), part("computer", "Computer", now.computer), part("", "Total today", now.phone + now.computer)));
+    box.append(el("dl", { className: "split" }, part("phone", "Phone", now.phone), part("computer", "Computer", now.computer), part("", totalLabel, now.phone + now.computer)));
 
     const [y, m, d] = today.split("-").map(Number);
     const week = [];
@@ -123,9 +130,53 @@
     box.append(chart);
     const week7 = (k) => week.reduce((n, w) => n + w[k], 0);
     box.append(el("p", { textContent: `Last 7 days: ${fmt(week7("phone"))} on phone, ${fmt(week7("computer"))} on computer. Phone counts Feed only. Computer counts Feed and YouTube.` }));
-    if (status) box.append(el("p", { textContent: status }));
-    box.append(el("button", { type: "button", className: "link", textContent: "Disconnect this device", onclick: () => { localStorage.removeItem("sync"); localStorage.removeItem("syncDevices"); status = ""; render(box, today); } }));
   }
+
+  // The card that pops up twice a day: the first time Feed is opened, and once the day's total reaches 1h 30m.
+  const LIMIT = 90 * 60;
+  const shownKey = (today) => `statsCard:${today}`;
+  const before = (today) => {
+    const [y, m, d] = today.split("-").map(Number);
+    const x = new Date(y, m - 1, d - 1, 12);
+    return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`;
+  };
+  let card = null; // { box, today, kind }
+
+  function drawCard() {
+    const { box, today, kind } = card;
+    const limit = kind === "limit";
+    box.textContent = "";
+    box.append(el("h2", { id: "stats-card-title", textContent: limit ? "You've hit 1h 30m today" : "Your time so far" }));
+    summary(box, today, limit ? today : before(today), limit ? "Total today" : "Yesterday");
+    if (!get("sync", null)) box.append(el("p", { textContent: "This device only, until you connect the others." }));
+    box.append(el("button", { type: "button", className: "go", textContent: "Continue", onclick: () => {
+      // Seeing the 1h 30m card covers the first one too.
+      set(shownKey(today), { ...get(shownKey(today), {}), first: true, ...(limit ? { limit: true } : {}) });
+      card.wrap.remove();
+      card = null;
+    } }));
+  }
+
+  // Returns true if a card is showing.
+  function maybeCard(today) {
+    if (card) return true;
+    const shown = get(shownKey(today), {});
+    const t = totals(today);
+    const kindDue = t.phone + t.computer >= LIMIT && !shown.limit ? "limit" : !shown.first ? "first" : null;
+    if (!kindDue) return false;
+    const box = el("div", { className: "stats" });
+    const wrap = el("div", { className: "stats-card" }, box);
+    wrap.setAttribute("role", "dialog");
+    wrap.setAttribute("aria-modal", "true");
+    wrap.setAttribute("aria-labelledby", "stats-card-title");
+    card = { box, wrap, today, kind: kindDue };
+    drawCard();
+    document.body.append(wrap);
+    box.querySelector(".go").focus();
+    return true;
+  }
+  // Fresh numbers from the other device arrived.
+  window.addEventListener("feedstats", () => { if (card) { drawCard(); card.box.querySelector(".go").focus(); } });
 
   // Kept after a disconnect, so reconnecting doesn't count this device twice.
   function newId() {
@@ -134,5 +185,5 @@
     return id;
   }
 
-  window.FeedStats = { sync, render };
+  window.FeedStats = { sync, render, maybeCard };
 })();
