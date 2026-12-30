@@ -135,6 +135,10 @@
     {
       "id": "thank-you-note",
       "date": "2026-12-29"
+    },
+    {
+      "id": "german-15",
+      "date": "2026-12-30"
     }
   ],
   "cycle": [
@@ -171,6 +175,7 @@
     "photo-cleanup",
     "plan-tomorrow",
     "read-chapter",
-    "thank-you-note"
+    "thank-you-note",
+    "german-15"
   ]
 }

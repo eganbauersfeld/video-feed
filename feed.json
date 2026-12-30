@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T19:47:09.533Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T19:16:18.874Z",
   "dayType": "normal",
   "eventCount": null,
   "budgetMinutes": 30,
   "weather": {
     "location": "boulder",
     "label": "Boulder, CO",
-    "high": 48,
-    "low": 26,
+    "high": 55,
+    "low": 29,
     "condition": "cloudy",
     "precipChance": 0,
     "goodWeather": true,
@@ -16,146 +16,146 @@
     "clearNight": false
   },
   "nudge": {
-    "id": "thank-you-note",
+    "id": "german-15",
     "minutes": 15,
     "lines": {
-      "normal": "Instead of another video: write a thank-you to a mentor or professor.",
-      "warn": "6 min left. After this, write a thank-you to a mentor or professor?",
-      "done": "Screen's done for today. Write a thank-you to a mentor or professor."
+      "normal": "Idea for today: do 15 minutes of German before Munich.",
+      "warn": "6 min left. Then do 15 minutes of German before Munich.",
+      "done": "That's today's videos. Do 15 minutes of German before Munich."
     }
   },
   "picks": [
     {
-      "videoId": "VLYpxBRsVGo",
-      "title": "Testing Inflatable Kayak In Big Waves",
-      "channel": "Sickos",
-      "channelId": "UCo3jL24p7R40vAD0TvZtTTA",
-      "thread": null,
-      "seconds": 2600,
-      "published": "2026-12-10T18:51:01Z",
-      "older": false,
-      "why": "New, 19 days ago"
-    },
-    {
-      "videoId": "9tBMICXRA3M",
-      "title": "Lamps are Boring, so i built this.",
-      "channel": "Make With Miles",
-      "channelId": "UCQJQB-ij7HNYKCyNdi0Y--Q",
-      "thread": null,
-      "seconds": 1355,
-      "published": "2026-12-10T14:38:27Z",
-      "older": false,
-      "why": "New, 19 days ago"
-    },
-    {
-      "videoId": "QGIY1frbVik",
-      "title": "Why the Internet is Dying.",
+      "videoId": "teAo0VKibww",
+      "title": "The Secret Behind China’s Impossibly Cheap Tech",
       "channel": "Mrwhosetheboss",
       "channelId": "UCMiJRAwDNSNzuYeN2uWa0pA",
       "thread": "Tech",
-      "seconds": 1485,
-      "published": "2026-12-10T11:22:37Z",
+      "seconds": 1703,
+      "published": "2026-12-30T11:42:33Z",
       "older": false,
-      "why": "New, 19 days ago"
+      "why": "New in the last day"
     },
     {
-      "videoId": "131Vc_cucz0",
-      "title": "Young Family’s Small Madrid Apartment With a Clever Flexible Layout, 60sqm/646sqft",
-      "channel": "Never Too Small",
-      "channelId": "UC_zQ777U6YTyatP3P1wi3xw",
-      "thread": "Beautiful design & making",
-      "seconds": 714,
-      "published": "2026-12-10T05:02:24Z",
+      "videoId": "QYn5PISWxgI",
+      "title": "Building the World's FASTEST Drone",
+      "channel": "I Build Stuff",
+      "channelId": "UCvPX16dsLkRAzvGZKFiOl2Q",
+      "thread": null,
+      "seconds": 1483,
+      "published": "2026-12-30T09:00:02Z",
       "older": false,
-      "why": "New, 19 days ago"
+      "why": "New in the last day"
     },
     {
-      "videoId": "4julfgclFsg",
-      "title": "I Designed Something Too Complex… Then I Had to Build 10",
-      "channel": "Studio Flow",
-      "channelId": "UC9dIabKnlWdspHH0BlJc3Vw",
-      "thread": "Beautiful design & making",
-      "seconds": 2460,
-      "published": "2026-12-09T04:01:43Z",
-      "older": false,
-      "why": "New, 20 days ago"
-    },
-    {
-      "videoId": "Usf2ezbgUa8",
-      "title": "A HECTIC Day In The Vookum Watch Store",
+      "videoId": "vl8TEH518rE",
+      "title": "Flipping A GOLD $120,000 Patek In NYC",
       "channel": "Vookum",
       "channelId": "UCkSjEY0XyPdPouTs_YqOoQA",
       "thread": "Watch dealing",
-      "seconds": 1690,
-      "published": "2026-12-08T23:00:25Z",
+      "seconds": 779,
+      "published": "2026-12-29T23:00:27Z",
       "older": false,
-      "why": "New, 20 days ago"
+      "why": "New in the last day"
     },
     {
-      "videoId": "Om5BiG1LgKI",
-      "title": "I went back to my old job to tear down their new 3D printer",
-      "channel": "Stuff Made Here",
-      "channelId": "UCj1VqrHhDte54oLgPG4xpuQ",
-      "thread": "Clever builds",
-      "seconds": 3223,
-      "published": "2026-12-08T22:10:59Z",
-      "older": false,
-      "why": "New, 20 days ago"
-    },
-    {
-      "videoId": "YvgyONZSLn8",
-      "title": "WhistlinDiesel's $16M ATV Collection is INSANE",
-      "channel": "WhistlinDiesel1000",
-      "channelId": "UCxaW7zwRupQmHvRTVpi10PA",
+      "videoId": "6E4NOMSz560",
+      "title": "I Hate Building Outside, so I built this.",
+      "channel": "Make With Miles",
+      "channelId": "UCQJQB-ij7HNYKCyNdi0Y--Q",
       "thread": null,
-      "seconds": 880,
-      "published": "2026-12-08T01:28:04Z",
+      "seconds": 1910,
+      "published": "2026-12-05T17:46:39Z",
       "older": false,
-      "why": "New, 21 days ago"
+      "why": "New, 25 days ago"
     },
     {
-      "videoId": "e3_CjcxJDH0",
-      "title": "What happens when PARKOUR meets CLIFF DIVING?",
-      "channel": "STORROR",
-      "channelId": "UCdPui8EYr_sX6q1xNXCRPXg",
-      "thread": null,
-      "seconds": 700,
-      "published": "2026-12-07T17:00:02Z",
+      "videoId": "mSC4ajdoFiM",
+      "title": "7 Yr Old Explores Japan (Snuggling Otters, Feeding Capybaras, Riding Bikes & Fishing)",
+      "channel": "Outdoor Tom",
+      "channelId": "UCiLW00N3_Qe5yazpDk8xxjA",
+      "thread": "Wild projects vlogs",
+      "seconds": 3067,
+      "published": "2026-12-05T12:00:02Z",
       "older": false,
-      "why": "New, 22 days ago"
+      "why": "New, 25 days ago"
     },
     {
-      "videoId": "A_5xGnBny0k",
-      "title": "Stealth is so much weirder than I thought...",
-      "channel": "Veritasium",
-      "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "thread": "Science & math aha",
-      "seconds": 2248,
-      "published": "2026-12-07T16:43:48Z",
-      "older": false,
-      "why": "New, 22 days ago"
-    },
-    {
-      "videoId": "m4sSThxGQL4",
-      "title": "Is Motorola... Back?",
-      "channel": "MKBHD",
-      "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+      "videoId": "qzK2hSTWCZU",
+      "title": "The BEST Phone of 2026.",
+      "channel": "Mrwhosetheboss",
+      "channelId": "UCMiJRAwDNSNzuYeN2uWa0pA",
       "thread": "Tech",
-      "seconds": 917,
-      "published": "2026-12-06T20:48:09Z",
+      "seconds": 1089,
+      "published": "2026-12-04T11:12:01Z",
       "older": false,
-      "why": "New, 22 days ago"
+      "why": "New, 26 days ago"
     },
     {
-      "videoId": "dwErtuGPXTE",
-      "title": "61 Simple Things Everyone Should Have in Their Home",
-      "channel": "Speeed",
-      "channelId": "UC_mmaVYaFmlfdxuKb6U69Yw",
-      "thread": null,
-      "seconds": 1080,
-      "published": "2026-12-05T21:00:20Z",
+      "videoId": "tek0YjbiNCE",
+      "title": "INSIDE LOOK: Daily Hustle In The Diamond District",
+      "channel": "Vookum",
+      "channelId": "UCkSjEY0XyPdPouTs_YqOoQA",
+      "thread": "Watch dealing",
+      "seconds": 914,
+      "published": "2026-12-04T00:00:34Z",
       "older": false,
-      "why": "New, 23 days ago"
+      "why": "New, 26 days ago"
+    },
+    {
+      "videoId": "F5YbeMQb1jY",
+      "title": "I Restored a Rare Dual Car and gave Rides in NYC",
+      "channel": "Prop Department",
+      "channelId": "UCU0wOR4RQA9L7ZBOeyQI20A",
+      "thread": null,
+      "seconds": 1453,
+      "published": "2026-12-01T22:52:41Z",
+      "older": false,
+      "why": "New, 28 days ago"
+    },
+    {
+      "videoId": "a71I98VGus4",
+      "title": "You're ☝🏼 phone-detox away from living a better life",
+      "channel": "Boke's Day Off",
+      "channelId": "UCNGiVQn0lkUJHEJcgt8XrLw",
+      "thread": null,
+      "seconds": 2801,
+      "published": "2026-12-01T19:07:39Z",
+      "older": false,
+      "why": "New, 29 days ago"
+    },
+    {
+      "videoId": "ia3zeWkBPHM",
+      "title": "The Only Watch Brands Worth Buying in 2026 ( Tier List )",
+      "channel": "Nico Leonard",
+      "channelId": "UCXPXfAAo-yV6Y-0PZecwBLw",
+      "thread": "Watch dealing",
+      "seconds": 3149,
+      "published": "2026-12-01T16:59:22Z",
+      "older": false,
+      "why": "New, 29 days ago"
+    },
+    {
+      "videoId": "bfJ-j0FRvSY",
+      "title": "finding purpose before addiction finds you",
+      "channel": "Boke's Day Off",
+      "channelId": "UCNGiVQn0lkUJHEJcgt8XrLw",
+      "thread": null,
+      "seconds": 2512,
+      "published": "2026-12-01T15:12:57Z",
+      "older": false,
+      "why": "New, 29 days ago"
+    },
+    {
+      "videoId": "1LXRta9_m3c",
+      "title": "A Day in the Life of a Family in the Coldest Place on Earth −71°C (−96°F) Yakutia",
+      "channel": "Kiun B",
+      "channelId": "UCewnpz5mc4Sjx4esAs54O0w",
+      "thread": null,
+      "seconds": 1108,
+      "published": "2026-10-16T00:04:25Z",
+      "older": true,
+      "why": "From 2026"
     }
   ]
 }
