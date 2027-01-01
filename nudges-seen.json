@@ -143,6 +143,10 @@
     {
       "id": "build-laptop-heat",
       "date": "2026-12-31"
+    },
+    {
+      "id": "album-front-to-back",
+      "date": "2027-01-01"
     }
   ],
   "cycle": [
@@ -181,6 +185,7 @@
     "read-chapter",
     "thank-you-note",
     "german-15",
-    "build-laptop-heat"
+    "build-laptop-heat",
+    "album-front-to-back"
   ]
 }
